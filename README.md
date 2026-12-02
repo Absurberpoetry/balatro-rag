@@ -2,7 +2,8 @@
 
 [![License](https://img.shields.io/badge/Code%20License-PolyForm--Noncommercial--1.0.0-orange.svg)](LICENSE)
 [![Data License](https://img.shields.io/badge/Data%20License-CC%20BY--NC--SA%203.0-blue.svg)](DATA_LICENSE.md)
-[![Base Model](https://img.shields.io/badge/Base%20Model-BAAI%2Fbge--m3-green.svg)](https://huggingface.co/BAAI/bge-m3)
+[![Hugging Face Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-Absurbedpoetry%2Fbalatro--bge--m3-yellow.svg)](https://huggingface.co/Absurbedpoetry/balatro-bge-m3)
+[![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-Absurbedpoetry%2Fbalatro--bilingual--rag-green.svg)](https://huggingface.co/datasets/Absurbedpoetry/balatro-bilingual-rag)
 
 > **面向《小丑牌》（Balatro）的中英双语 RAG 知识库与领域微调向量检索模型**
 >
@@ -76,7 +77,7 @@ import json
 import numpy as np
 from sentence_transformers import SentenceTransformer
 
-model = SentenceTransformer("Absurberpoetry/balatro-bge-m3")  # 或本地 balatro-bge-m3-fp16 目录
+model = SentenceTransformer("Absurbedpoetry/balatro-bge-m3")  # Hugging Face 一键加载，或指向本地 balatro-bge-m3-fp16 目录
 kb = [json.loads(line) for line in open("data/balatro_kb.jsonl", encoding="utf-8")]
 
 doc_embs = model.encode([d["text"] for d in kb], normalize_embeddings=True, batch_size=32)
