@@ -1,0 +1,902 @@
+[
+  {
+    "id": "balatro_2104",
+    "title": "1,000K",
+    "zh_name": "1,000K",
+    "aliases": ["100万筹码成就", "百万分成就", "偶像解锁成就"],
+    "zh_summary": "单次出牌得分达到1,000,000筹码解锁的成就，与小丑牌“偶像”共享解锁条件。",
+    "queries": [
+      "小丑牌1,000K成就要怎么解锁？",
+      "单手打出100万分能解锁什么成就和哪张小丑牌？",
+      "Balatro里的1,000K成就和The Idol偶像解锁条件一样吗？"
+    ]
+  },
+  {
+    "id": "balatro_2111",
+    "title": "100,000K",
+    "zh_name": "100,000K",
+    "aliases": ["1亿筹码成就", "一亿分成就", "特技演员解锁成就"],
+    "zh_summary": "单次出牌得分达到100,000,000筹码解锁的成就，与“特技演员”共享解锁条件。",
+    "queries": [
+      "小丑牌100,000K成就是什么解锁条件？",
+      "一手打出1亿筹码会解锁哪个成就和小丑牌？",
+      "100,000K成就和Stuntman特技演员的解锁条件相同吗？"
+    ]
+  },
+  {
+    "id": "balatro_2103",
+    "title": "10K",
+    "zh_name": "10K",
+    "aliases": ["1万筹码成就", "一万分成就", "六六大顺解锁成就"],
+    "zh_summary": "单次出牌得分达到10,000筹码解锁的成就，与小丑牌“六六大顺”共享解锁条件。",
+    "queries": [
+      "小丑牌10K成就怎么拿？",
+      "单次出牌打出一万筹码能解锁什么小丑和成就？",
+      "10K成就和Oops! All 6s六六大顺是一个条件吗？"
+    ]
+  },
+  {
+    "id": "balatro_1417",
+    "title": "15 Minute City",
+    "zh_name": "15分钟城市",
+    "aliases": ["15分钟都市", "十五分钟城市", "15分钟城市挑战"],
+    "zh_summary": "挑战牌组，移除全部A、2、3并替换为双倍人头牌，开局自带永恒“捷径”与“搭乘巴士”。",
+    "queries": [
+      "15分钟城市挑战牌组怎么玩？",
+      "把A和2、3全删掉换成双倍人头牌的是哪个挑战？",
+      "15 Minute City挑战自带Shortcut和Ride the Bus怎么配合？"
+    ]
+  },
+  {
+    "id": "balatro_752",
+    "title": "8 Ball",
+    "zh_name": "8号球",
+    "aliases": ["八号球", "黑八", "8号球小丑"],
+    "zh_summary": "普通小丑牌，每打出一张计分的8，有1/4几率生成1张塔罗牌（需消耗牌槽位有空余）。",
+    "queries": [
+      "8号球小丑牌效果是什么？",
+      "打8有几率掉塔罗牌的是哪张普通小丑？",
+      "8 Ball配六六大顺Oops! All 6s能把掉塔罗概率翻倍吗？"
+    ]
+  },
+  {
+    "id": "balatro_574",
+    "title": "Abandoned Deck",
+    "zh_name": "废弃牌组",
+    "aliases": ["无人头牌组", "无脸牌组", "废弃"],
+    "zh_summary": "开局牌库没有J、Q、K人头牌的可解锁牌组，使用绿色牌组任意赌注通关即可解锁。",
+    "queries": [
+      "废弃牌组有什么效果，怎么解锁？",
+      "开局一张J、Q、K人头牌都没有的是哪个牌组？",
+      "Abandoned Deck配合搭乘巴士Ride the Bus或顺子流强吗？"
+    ]
+  },
+  {
+    "id": "balatro_709",
+    "title": "Abstract Joker",
+    "zh_name": "抽象小丑",
+    "aliases": ["抽象", "抽象画小丑"],
+    "zh_summary": "普通小丑牌，每拥有一张小丑牌便获得+3倍率。",
+    "queries": [
+      "抽象小丑的作用是什么？",
+      "按身上小丑牌数量每张加3倍率的是哪张普通小丑？",
+      "Abstract Joker配合负片Negative小丑能加多少Mult？"
+    ]
+  },
+  {
+    "id": "balatro_887",
+    "title": "Achievements",
+    "zh_name": "成就",
+    "aliases": ["全成就", "Steam成就", "奖杯"],
+    "zh_summary": "《小丑牌》各平台成就系统，PC与主机共31项成就（PlayStation平台为32项奖杯）。",
+    "queries": [
+      "小丑牌全成就有多少个，怎么查看？",
+      "Balatro的成就和奖杯数量在Steam和PS上一样吗？",
+      "开种子局Seeded Run能解锁Achievements吗？"
+    ]
+  },
+  {
+    "id": "balatro_760",
+    "title": "Acrobat",
+    "zh_name": "杂技演员",
+    "aliases": ["杂技", "最后一手3倍"],
+    "zh_summary": "罕见小丑牌，每回合最后一次出牌时提供X3乘倍率。",
+    "queries": [
+      "杂技演员小丑牌效果是什么？",
+      "只剩最后一次出牌机会时给X3乘倍率的是哪张小丑？",
+      "Acrobat配合黄昏Dusk或蓝图Blueprint打最后一手怎么结算？"
+    ]
+  },
+  {
+    "id": "balatro_956",
+    "title": "Activation Type",
+    "zh_name": "触发类型",
+    "aliases": ["激活类型", "结算顺序", "触发时机"],
+    "zh_summary": "决定小丑牌在不同阶段（计分时、手牌中、独立触发等）按何种顺序结算的核心机制。",
+    "queries": [
+      "小丑牌的触发类型和结算顺序怎么看？",
+      "为什么有的小丑在手牌里触发有的在计分时触发？",
+      "Balatro中Activation Type对男爵Baron和蓝图Blueprint有什么影响？"
+    ]
+  },
+  {
+    "id": "balatro_1767",
+    "title": "Amber Acorn",
+    "zh_name": "琥珀橡果",
+    "aliases": ["翻面打乱小丑Boss", "橡果Boss", "琥珀橡实"],
+    "zh_summary": "底注8终极Boss盲注之一，进入盲注时将所有小丑牌背面朝上翻面并打乱位置。",
+    "queries": [
+      "琥珀橡果Boss盲注有什么效果？",
+      "会把所有小丑牌盖住并洗牌打乱位置的是哪个底注8 Boss？",
+      "打Amber Acorn时怎么快速判断蓝图Blueprint和乘倍率小丑的位置？"
+    ]
+  },
+  {
+    "id": "balatro_577",
+    "title": "Anaglyph Deck",
+    "zh_name": "浮雕牌组",
+    "aliases": ["双倍标签牌组", "浮雕", "叠标签牌组"],
+    "zh_summary": "每击败一个Boss盲注获得1个双倍标签的可解锁牌组，通关黑色赌注难度后解锁。",
+    "queries": [
+      "浮雕牌组怎么解锁，效果是什么？",
+      "每次打完Boss盲注白送一个双倍标签的是哪个牌组？",
+      "Anaglyph Deck屯双倍标签去换负片标签Negative Tag怎么玩？"
+    ]
+  },
+  {
+    "id": "balatro_780",
+    "title": "Ancient Joker",
+    "zh_name": "古代小丑",
+    "aliases": ["古神小丑", "古代", "换花色1.5倍"],
+    "zh_summary": "稀有小丑牌，打出指定花色的牌计分时每张给X1.5乘倍率，花色每回合结束切换。",
+    "queries": [
+      "古代小丑效果是什么，指定花色怎么变化？",
+      "每回合随机换花色、计分牌每张X1.5倍的是哪张稀有小丑？",
+      "Ancient Joker会选牌库里没有的花色吗，和万能牌Wild Card怎么配？"
+    ]
+  },
+  {
+    "id": "balatro_1145",
+    "title": "Ankh",
+    "zh_name": "安卡",
+    "aliases": ["生命十字章", "安卡十字", "复制小丑幻灵牌"],
+    "zh_summary": "幻灵牌，随机复制一张已拥有的小丑牌，并摧毁其余所有非永恒小丑牌。",
+    "queries": [
+      "幻灵牌安卡的效果是什么？",
+      "随机复制一张小丑并把其他小丑全炸掉的是哪张幻灵牌？",
+      "Ankh能保留带永恒Eternal贴纸的小丑牌吗，复制会继承负片吗？"
+    ]
+  },
+  {
+    "id": "balatro_2094",
+    "title": "Ante Up!",
+    "zh_name": "底注提升！",
+    "aliases": ["达到底注4", "底注4成就", "表演者解锁成就"],
+    "zh_summary": "抵达底注4即可解锁的成就，同时与小丑牌“表演者”共享解锁条件。",
+    "queries": [
+      "Ante Up!成就要打到第几底注才能解锁？",
+      "打到底注4会解锁哪个成就和小丑牌？",
+      "小丑牌Ante Up!成就和Showman表演者的解锁条件一致吗？"
+    ]
+  },
+  {
+    "id": "balatro_2095",
+    "title": "Ante Upper!",
+    "zh_name": "再提底注！",
+    "aliases": ["达到底注8", "底注8成就", "花盆解锁成就"],
+    "zh_summary": "抵达底注8即可解锁的成就，同时与小丑牌“花盆”共享解锁条件。",
+    "queries": [
+      "Ante Upper!成就要怎么达成？",
+      "打到第8底注会解锁哪个成就和哪张小丑牌？",
+      "Ante Upper!和Flower Pot花盆是不是同一个解锁条件？"
+    ]
+  },
+  {
+    "id": "balatro_1694",
+    "title": "Antimatter",
+    "zh_name": "反物质",
+    "aliases": ["反物质优惠券", "加小丑槽优惠券"],
+    "zh_summary": "二阶优惠券（需先购买“空白”），效果为永久提供+1小丑牌槽位。",
+    "queries": [
+      "反物质优惠券怎么在商店刷出来？",
+      "能永久加一个小丑槽位的优惠券叫什么？",
+      "买了Blank空白之后Antimatter一定会出现吗？"
+    ]
+  },
+  {
+    "id": "balatro_733",
+    "title": "Arrowhead",
+    "zh_name": "箭头",
+    "aliases": ["黑桃加筹码", "箭头小丑"],
+    "zh_summary": "罕见小丑牌，打出的黑桃牌在计分时每张提供+50筹码。",
+    "queries": [
+      "箭头小丑牌有什么效果？",
+      "每打出一张计分的黑桃就加50筹码的是哪张小丑？",
+      "Arrowhead在黑桃同花流或配悬空选票Hanging Chad时强吗？"
+    ]
+  },
+  {
+    "id": "balatro_826",
+    "title": "Astronomer",
+    "zh_name": "天文学家",
+    "aliases": ["行星免费", "星球包免费小丑"],
+    "zh_summary": "罕见小丑牌，商店中的所有星球牌与天体包全部免费。",
+    "queries": [
+      "天文学家小丑牌效果是什么？",
+      "能让商店里所有星球牌和天体包变免费的是哪张小丑？",
+      "Astronomer和星座Constellation或者篝火Campfire怎么联动？"
+    ]
+  },
+  {
+    "id": "balatro_2117",
+    "title": "Astronomy",
+    "zh_name": "天文学",
+    "aliases": ["全星球牌成就", "天文学家解锁成就"],
+    "zh_summary": "在图鉴中发现全部星球牌后解锁的成就，同时与“天文学家”共享解锁条件。",
+    "queries": [
+      "Astronomy成就要怎么解锁？",
+      "收集发现所有星球牌解锁的成就和小丑牌分别是什么？",
+      "Astronomy成就需要开出谷神星Ceres、厄里斯Eris这些隐藏星球牌吗？"
+    ]
+  },
+  {
+    "id": "balatro_1139",
+    "title": "Aura",
+    "zh_name": "灵气",
+    "aliases": ["光环", "加版本幻灵牌"],
+    "zh_summary": "幻灵牌，为手牌中选定的1张牌随机添加闪箔、镭射或多彩版本。",
+    "queries": [
+      "幻灵牌灵气的效果是什么？",
+      "可以给一张手牌随机附上闪箔、镭射或多彩版本的幻灵牌叫什么？",
+      "Aura有机会给手牌附上负片Negative版本吗？"
+    ]
+  },
+  {
+    "id": "balatro_150",
+    "title": "Balatro",
+    "zh_name": "小丑牌",
+    "aliases": ["Balatro", "巴拉特罗"],
+    "zh_summary": "由LocalThunk开发、Playstack发行的扑克主题肉鸽卡牌构筑游戏。",
+    "queries": [
+      "小丑牌Balatro是什么类型的游戏，作者是谁？",
+      "像打德州扑克一样凑牌型的肉鸽卡牌游戏叫什么名字？",
+      "Balatro基础算分里的筹码Chips和倍率Mult是怎么计算的？"
+    ]
+  },
+  {
+    "id": "balatro_1",
+    "title": "Balatro Wiki",
+    "zh_name": "小丑牌维基百科",
+    "aliases": ["Balatro Wiki", "小丑牌Wiki"],
+    "zh_summary": "收录《小丑牌》全卡牌、盲注、机制与版本资料的社区英文维基索引页。",
+    "queries": [
+      "Balatro Wiki主要收录了哪些资料分类？",
+      "哪里可以查小丑牌的全图鉴和机制百科？",
+      "Balatro Wiki里的Articles板块包含哪些条目？"
+    ]
+  },
+  {
+    "id": "balatro_724",
+    "title": "Banner",
+    "zh_name": "旗帜",
+    "aliases": ["横幅", "剩弃牌加筹码"],
+    "zh_summary": "普通小丑牌，每保留1次剩余弃牌次数便提供+30筹码。",
+    "queries": [
+      "旗帜小丑牌加多少筹码？",
+      "剩余弃牌次数越多加筹码越多的普通小丑叫什么？",
+      "Banner和窃贼Burglar一起拿的话还能吃到筹码加成吗？"
+    ]
+  },
+  {
+    "id": "balatro_776",
+    "title": "Baron",
+    "zh_name": "男爵",
+    "aliases": ["国王流核心", "男爵流", "手牌K1.5倍"],
+    "zh_summary": "稀有小丑牌，手牌中每留有一张K（国王）便提供X1.5乘倍率。",
+    "queries": [
+      "男爵小丑牌效果是什么？",
+      "把K留在手里不打就能一直乘1.5倍的核心小丑叫什么？",
+      "Baron男爵流怎么搭配哑剧演员Mime和红封钢铁K冲无尽e分？"
+    ]
+  },
+  {
+    "id": "balatro_2553",
+    "title": "Base",
+    "zh_name": "基础版",
+    "aliases": ["无版本", "白板版本", "Base版本"],
+    "zh_summary": "没有任何额外版本特效的默认版本，适用于扑克牌、小丑牌与消耗牌。",
+    "queries": [
+      "小丑牌里的基础版Base版本是什么意思？",
+      "为什么闪箔或负片标签要求商店里的牌必须是无版本白板？",
+      "Base edition和闪箔Foil、多彩Polychrome这些Edition有什么区别？"
+    ]
+  },
+  {
+    "id": "balatro_758",
+    "title": "Baseball Card",
+    "zh_name": "棒球卡",
+    "aliases": ["棒球", "罕见小丑1.5倍"],
+    "zh_summary": "稀有小丑牌，每张罕见（Uncommon）小丑牌都会提供X1.5乘倍率。",
+    "queries": [
+      "棒球卡小丑牌怎么触发乘倍率？",
+      "能让所有罕见小丑各自提供X1.5倍的是哪张稀有小丑？",
+      "Baseball Card本身会触发X1.5倍吗，配合蓝图Blueprint怎么算？"
+    ]
+  },
+  {
+    "id": "balatro_1743",
+    "title": "Big Blind",
+    "zh_name": "大盲注",
+    "aliases": ["大盲", "Big Blind"],
+    "zh_summary": "每个底注的第二个盲注，分数要求为底注基础值的1.5倍，击败固定奖励$4，可跳过换标签。",
+    "queries": [
+      "大盲注的分数倍率和通关奖励是多少？",
+      "每个底注第二个可以跳过换标签的盲注叫什么？",
+      "Big Blind在更高赌注Stake下还会给金钱奖励吗？"
+    ]
+  },
+  {
+    "id": "balatro_2113",
+    "title": "Big Hands",
+    "zh_name": "大手笔",
+    "aliases": ["80张牌成就", "巨手成就"],
+    "zh_summary": "单局内使牌库总牌数达到80张或以上即可解锁的成就。",
+    "queries": [
+      "大手笔Big Hands成就要怎么解锁？",
+      "单局把牌组扩充到80张以上会解锁哪个成就？",
+      "用DNA、证书Certificate或魔术把戏刷牌库容易做Big Hands吗？"
+    ]
+  },
+  {
+    "id": "balatro_567",
+    "title": "Black Deck",
+    "zh_name": "黑色牌组",
+    "aliases": ["黑牌组", "6槽牌组", "黑色"],
+    "zh_summary": "提供+1小丑牌槽位但每回合-1出牌次数的可解锁牌组，收集发现100个物品后解锁。",
+    "queries": [
+      "黑色牌组有什么正负效果，怎么解锁？",
+      "开局多一个丑槽但少一次出牌机会的是哪个牌组？",
+      "为什么大家都说Black Deck打金注Gold Stake最难？"
+    ]
+  },
+  {
+    "id": "balatro_1133",
+    "title": "Black Hole",
+    "zh_name": "黑洞",
+    "aliases": ["全牌型升级", "黑洞幻灵牌"],
+    "zh_summary": "极稀有的幻灵牌，使用后使所有扑克牌型（含未发现隐藏牌型）全部升1级。",
+    "queries": [
+      "幻灵牌黑洞的效果是什么？",
+      "能一次性把所有牌型包括五条和同花五条全升一级的卡叫什么？",
+      "Black Hole除了幻灵包还能在天体包Celestial Pack里开到吗？"
+    ]
+  },
+  {
+    "id": "balatro_1646",
+    "title": "Black Stake",
+    "zh_name": "黑色赌注",
+    "aliases": ["黑注", "永恒贴纸难度"],
+    "zh_summary": "第四档赌注难度，商店开始刷出带有“永恒”贴纸的小丑牌（不可出售或被摧毁）。",
+    "queries": [
+      "黑色赌注新增了什么难度规则？",
+      "从哪个赌注开始商店会出现不能卖也不能炸的永恒小丑？",
+      "Black Stake里的Eternal小丑和安卡Ankh、疯狂Madness怎么配合？"
+    ]
+  },
+  {
+    "id": "balatro_665",
+    "title": "Blackboard",
+    "zh_name": "黑板",
+    "aliases": ["黑牌3倍", "全黑手牌"],
+    "zh_summary": "罕见小丑牌，若留在手中的牌全为黑桃或梅花（或无手牌），则提供X3乘倍率。",
+    "queries": [
+      "黑板小丑牌的X3倍率怎么触发？",
+      "手上剩下的牌全是黑桃和梅花就给3倍倍率的是哪张小丑？",
+      "Blackboard配合石头牌Stone Card或万能牌Wild Card会破坏条件吗？"
+    ]
+  },
+  {
+    "id": "balatro_1693",
+    "title": "Blank",
+    "zh_name": "空白",
+    "aliases": ["空白优惠券", "白板优惠券"],
+    "zh_summary": "一阶优惠券，表面无任何效果，累计购买10次后可解锁强力二阶优惠券“反物质”。",
+    "queries": [
+      "空白优惠券买来真的什么用都没有吗？",
+      "那个写着毫无作用的优惠券买了之后能解锁什么？",
+      "Blank Voucher需要买几次才能解锁Antimatter反物质？"
+    ]
+  },
+  {
+    "id": "balatro_1461",
+    "title": "Blast Off",
+    "zh_name": "发射升空",
+    "aliases": ["发射升空挑战", "火箭星座挑战"],
+    "zh_summary": "挑战牌组，仅4个小丑槽位且锁定永恒“星座”与“火箭”，出牌弃牌各2次且无盲注钱与利息。",
+    "queries": [
+      "发射升空挑战牌组的规则和限制是什么？",
+      "自带永恒星座和永恒火箭且没有利息的挑战叫什么？",
+      "Blast Off挑战只有2次出牌和2次弃牌要怎么过渡前期？"
+    ]
+  },
+  {
+    "id": "balatro_317",
+    "title": "Blinds and Antes",
+    "zh_name": "盲注与底注",
+    "aliases": ["盲注机制", "底注机制", "关卡规则"],
+    "zh_summary": "游戏核心关卡推进机制，每个底注含小盲注、大盲注与Boss盲注，打够分数即可过关。",
+    "queries": [
+      "小丑牌里的盲注和底注是什么关系？",
+      "每个底注的三个关卡分别叫什么，分数要求怎么涨？",
+      "Blinds and Antes打完第8底注后还能继续打无尽模式吗？"
+    ]
+  },
+  {
+    "id": "balatro_4495",
+    "title": "Blocking",
+    "zh_name": "重复屏蔽",
+    "aliases": ["查重机制", "防重复机制", "禁重机制"],
+    "zh_summary": "防止相同小丑牌、消耗牌或优惠券同时在商店或卡池中重复出现的机制（可被“表演者”解除）。",
+    "queries": [
+      "小丑牌的防重复屏蔽机制是怎么运作的？",
+      "为什么手里拿了一张小丑后商店就不会再刷出同一张了？",
+      "Showman表演者是怎么绕过Blocking机制拿多张Blueprint蓝图的？"
+    ]
+  },
+  {
+    "id": "balatro_782",
+    "title": "Bloodstone",
+    "zh_name": "血石",
+    "aliases": ["红桃1.5倍", "血石小丑"],
+    "zh_summary": "罕见小丑牌，打出的红桃牌计分时每张有1/2几率提供X1.5乘倍率。",
+    "queries": [
+      "血石小丑牌的概率和倍率效果是什么？",
+      "打红桃同花有二分之一几率每张给1.5倍的是哪张小丑？",
+      "Bloodstone配合六六大顺Oops! All 6s是不是变成必触发X1.5？"
+    ]
+  },
+  {
+    "id": "balatro_562",
+    "title": "Blue Deck",
+    "zh_name": "蓝色牌组",
+    "aliases": ["蓝牌组", "加手牌牌组", "蓝色"],
+    "zh_summary": "每回合提供+1出牌次数的可解锁牌组，在图鉴中发现20个物品即可解锁。",
+    "queries": [
+      "蓝色牌组的效果和解锁条件是什么？",
+      "每回合多一次出牌机会的是哪个基础牌组？",
+      "Blue Deck和红色牌组Red Deck比起来哪个前期经济更好？"
+    ]
+  },
+  {
+    "id": "balatro_729",
+    "title": "Blue Joker",
+    "zh_name": "蓝色小丑",
+    "aliases": ["蓝小丑", "蓝丑", "蓝牌小丑"],
+    "zh_summary": "普通小丑牌，牌组中每剩余一张未抽出的牌便提供+2筹码。",
+    "queries": [
+      "蓝色小丑加筹码是怎么算的？",
+      "牌库里剩多少张牌就每张加2筹码的是哪张小丑？",
+      "Blue Joker和DNA或者大理石小丑增厚牌库是不是很配？"
+    ]
+  },
+  {
+    "id": "balatro_1740",
+    "title": "Blue Seal",
+    "zh_name": "蓝封",
+    "aliases": ["蓝色蜡封", "蓝蜡封", "星球封"],
+    "zh_summary": "蜡封修饰之一，回合结束时若该牌留在手中，则生成一张本局最后打出牌型对应的星球牌。",
+    "queries": [
+      "蓝色蜡封有什么效果，怎么触发？",
+      "回合结束留在手里能产一张对应牌型星球牌的是什么蜡封？",
+      "Blue Seal配合哑剧演员Mime能生两张Planet星球牌吗？"
+    ]
+  },
+  {
+    "id": "balatro_1647",
+    "title": "Blue Stake",
+    "zh_name": "蓝色赌注",
+    "aliases": ["蓝注", "减弃牌难度"],
+    "zh_summary": "第五档赌注难度，永久使玩家每回合减少1次弃牌次数。",
+    "queries": [
+      "蓝色赌注增加了什么负面效果？",
+      "从哪个赌注开始每回合会少一次弃牌次数？",
+      "Blue Stake少1次Discard后打高牌和对子是不是比顺子同花稳？"
+    ]
+  },
+  {
+    "id": "balatro_756",
+    "title": "Blueprint",
+    "zh_name": "蓝图",
+    "aliases": ["Blueprint", "右复制"],
+    "zh_summary": "顶级稀有小丑牌，复制其右侧相邻小丑牌的能力。",
+    "queries": [
+      "蓝图小丑牌怎么用，复制哪一边？",
+      "能复制右边那张小丑效果的神卡叫什么？",
+      "Blueprint和头脑风暴Brainstorm能互相复制或者套娃复制吗？"
+    ]
+  },
+  {
+    "id": "balatro_2557",
+    "title": "Bonus cards",
+    "zh_name": "奖励牌",
+    "aliases": ["加筹码牌", "30筹码增强牌", "Bonus牌"],
+    "zh_summary": "卡牌增强类型之一，打出并计分时额外提供+30筹码（由塔罗牌“教皇”赋予）。",
+    "queries": [
+      "奖励牌增强效果加多少筹码？",
+      "牌面写着额外+30筹码的增强扑克牌叫什么？",
+      "Bonus card用教皇Hierophant贴上去后配合悬空选票能触发多次吗？"
+    ]
+  },
+  {
+    "id": "balatro_541",
+    "title": "Booster Packs",
+    "zh_name": "补充包",
+    "aliases": ["卡包", "开包", "补充包机制"],
+    "zh_summary": "商店购买或标签获得的卡包，含秘术包、天体包、小丑包、幻灵包与标准包五大类。",
+    "queries": [
+      "小丑牌商店里的补充包有哪些种类？",
+      "开塔罗牌、星球牌和幻灵牌的卡包分别叫什么？",
+      "Booster Packs里的Mega超级包和Jumbo大包有什么区别？"
+    ]
+  },
+  {
+    "id": "balatro_721",
+    "title": "Bootstraps",
+    "zh_name": "自力更生",
+    "aliases": ["靴带", "钱加倍率", "存款倍率"],
+    "zh_summary": "罕见小丑牌，玩家每持有$5资金便获得+2倍率。",
+    "queries": [
+      "自力更生小丑牌效果是什么？",
+      "每有5块钱就加2倍率的是哪张经济流小丑？",
+      "Bootstraps和公牛Bull一起拿时配合信用卡Credit Card负债会怎样？"
+    ]
+  },
+  {
+    "id": "balatro_1727",
+    "title": "Boss Tag",
+    "zh_name": "Boss标签",
+    "aliases": ["首领标签", "重随Boss标签"],
+    "zh_summary": "跳过盲注获得的标签之一，立即重随当前底注的Boss盲注。",
+    "queries": [
+      "Boss标签有什么作用？",
+      "跳过小盲或大盲后能直接换掉当前Boss盲注的是哪个标签？",
+      "遇到克制流派的Boss时跳盲拿Boss Tag能保证换到不克制的吗？"
+    ]
+  },
+  {
+    "id": "balatro_773",
+    "title": "Brainstorm",
+    "zh_name": "头脑风暴",
+    "aliases": ["脑暴", "左复制"],
+    "zh_summary": "顶级稀有小丑牌，复制最左侧第一张小丑牌的能力。",
+    "queries": [
+      "头脑风暴小丑牌效果是什么，复制哪个位置？",
+      "永远复制最左边那张小丑效果的卡牌叫什么？",
+      "Brainstorm和蓝图Blueprint摆在一起怎么调整站位最大化倍率？"
+    ]
+  },
+  {
+    "id": "balatro_1458",
+    "title": "Bram Poker",
+    "zh_name": "布拉姆扑克",
+    "aliases": ["吸血鬼挑战", "布拉姆扑克挑战"],
+    "zh_summary": "挑战牌组，商店不再出现小丑牌，开局自带永恒“吸血鬼”，需靠塔罗牌与增强牌喂养成长。",
+    "queries": [
+      "布拉姆扑克挑战怎么过，为什么商店不卖小丑？",
+      "开局锁定永恒吸血鬼且商店没有小丑牌的是哪个挑战？",
+      "Bram Poker挑战里怎么靠塔罗牌给Vampire吸血鬼叠倍率？"
+    ]
+  },
+  {
+    "id": "balatro_2204",
+    "title": "Buffoon Tag",
+    "zh_name": "小丑标签",
+    "aliases": ["小丑包标签", "白嫖超级小丑包"],
+    "zh_summary": "跳过盲注获得的标签之一，下一次进商店免费赠送一个超级小丑包。",
+    "queries": [
+      "小丑标签的效果是什么？",
+      "跳过盲注后白送一个超级小丑包的是哪个标签？",
+      "Buffoon Tag在第一底注值得为了免费Mega Buffoon Pack跳过小盲吗？"
+    ]
+  },
+  {
+    "id": "balatro_1024",
+    "title": "Bugs",
+    "zh_name": "已知Bug列表",
+    "aliases": ["游戏Bug", "维基Bug清单"],
+    "zh_summary": "Balatro维基用于记录各版本已知游戏漏洞与待复测问题的内部核查页面。",
+    "queries": [
+      "Balatro Wiki的Bugs页面是干什么用的？",
+      "小丑牌维基哪里记录了各版本的已知漏洞清单？",
+      "Balatro有哪些常见的版本Bugs需要注意？"
+    ]
+  },
+  {
+    "id": "balatro_731",
+    "title": "Bull",
+    "zh_name": "公牛",
+    "aliases": ["斗牛", "钱加筹码"],
+    "zh_summary": "罕见小丑牌，玩家每持有$1资金便获得+2筹码。",
+    "queries": [
+      "公牛小丑牌效果是什么？",
+      "手里每有1块钱就加2筹码的是哪张小丑？",
+      "Bull配合自力更生Bootstraps走存款经济流怎么玩？"
+    ]
+  },
+  {
+    "id": "balatro_745",
+    "title": "Burglar",
+    "zh_name": "窃贼",
+    "aliases": ["江洋大盗", "大盗", "飞贼"],
+    "zh_summary": "罕见小丑牌，选择盲注时获得+3出牌次数，并失去所有弃牌次数。",
+    "queries": [
+      "窃贼小丑牌会怎么改变出牌和弃牌次数？",
+      "进盲注时失去全部弃牌但多加3次出牌的是哪张小丑？",
+      "Burglar配合绿小丑Green Joker或蓝图Blueprint开局能叠出牌次数吗？"
+    ]
+  },
+  {
+    "id": "balatro_827",
+    "title": "Burnt Joker",
+    "zh_name": "烧焦小丑",
+    "aliases": ["烧焦", "弃牌升级", "焦糊小丑"],
+    "zh_summary": "稀有小丑牌，每回合首次弃牌时，将其所弃牌型对应的扑克牌型等级提升1级。",
+    "queries": [
+      "烧焦小丑牌的效果怎么触发？",
+      "每回合第一次弃牌就能帮那个牌型升一级的稀有小丑叫什么？",
+      "Burnt Joker配合蓝图Blueprint能一次弃牌升两级高牌或对子吗？"
+    ]
+  },
+  {
+    "id": "balatro_743",
+    "title": "Business Card",
+    "zh_name": "名片",
+    "aliases": ["人头打钱", "名片小丑"],
+    "zh_summary": "普通小丑牌，打出的人头牌计分时有1/2几率获得$2。",
+    "queries": [
+      "名片小丑牌的打钱效果是什么？",
+      "打出J、Q、K计分有二分之一概率给2块钱的是哪张小丑？",
+      "Business Card配合空想性错视Pareidolia或悬空选票能狂刷钱吗？"
+    ]
+  },
+  {
+    "id": "balatro_774",
+    "title": "Campfire",
+    "zh_name": "篝火",
+    "aliases": ["营火", "卖卡加倍率"],
+    "zh_summary": "稀有小丑牌，每卖出一张牌自身获得X0.25乘倍率，击败Boss盲注后重置为X1。",
+    "queries": [
+      "篝火小丑牌什么时候会重置倍率？",
+      "每卖一张牌就涨X0.25倍但打完Boss清零的是哪张稀有小丑？",
+      "Campfire怎么配合经济流在商店反复买卖消耗牌刷倍率？"
+    ]
+  },
+  {
+    "id": "balatro_790",
+    "title": "Canio",
+    "zh_name": "卡尼奥",
+    "aliases": ["碎脸传奇", "炸人头传奇", "Canio"],
+    "zh_summary": "传奇小丑牌，每当一张人头牌被摧毁时，自身永久获得+X1乘倍率。",
+    "queries": [
+      "传奇小丑卡尼奥怎么叠加乘倍率？",
+      "只要销毁J、Q、K人头牌就永久加X1倍的传奇小丑叫什么？",
+      "Canio配合倒吊人Hanged Man、玻璃牌碎裂或交易卡Trading Card怎么养？"
+    ]
+  },
+  {
+    "id": "balatro_2101",
+    "title": "Card Discarder",
+    "zh_name": "弃牌达人",
+    "aliases": ["弃牌者成就", "弃2500张牌成就", "回收术解锁成就"],
+    "zh_summary": "累计弃掉至少2,500张牌解锁的成就，同时与优惠券“回收术”共享解锁条件。",
+    "queries": [
+      "Card Discarder成就需要弃掉多少张牌？",
+      "累计弃牌2500张会解锁哪个成就和优惠券？",
+      "Card Discarder和Recyclomancy优惠券的解锁条件一样吗？"
+    ]
+  },
+  {
+    "id": "balatro_459",
+    "title": "Card modifiers",
+    "zh_name": "卡牌修饰",
+    "aliases": ["卡牌强化", "牌面词条", "增强版本蜡封贴纸"],
+    "zh_summary": "附加在卡牌上的升级词条总称，分为增强、版本、蜡封与贴纸四大类。",
+    "queries": [
+      "小丑牌里的卡牌修饰共有哪四大类？",
+      "一张扑克牌能不能同时拥有增强、版本和蜡封？",
+      "Card modifiers里的Enhancement、Edition和Seal有什么区别？"
+    ]
+  },
+  {
+    "id": "balatro_2100",
+    "title": "Card Player",
+    "zh_name": "纸牌玩家",
+    "aliases": ["出牌达人成就", "打2500张牌成就", "玉米片夹解锁成就"],
+    "zh_summary": "累计打出至少2,500张牌解锁的成就，同时与优惠券“玉米片夹”共享解锁条件。",
+    "queries": [
+      "Card Player成就需要打出多少张牌才能解锁？",
+      "累计打出2500张牌解锁的成就和优惠券叫什么？",
+      "Card Player和Nacho Tong优惠券是不是共享同一个解锁进度？"
+    ]
+  },
+  {
+    "id": "balatro_952",
+    "title": "Card Ranks",
+    "zh_name": "卡牌点数",
+    "aliases": ["牌面点数", "点数机制", "人头牌点数"],
+    "zh_summary": "标准扑克牌的13种点数，包含A、数字牌2至10以及人头牌J、Q、K。",
+    "queries": [
+      "小丑牌里扑克牌的点数的分类有哪些？",
+      "哪些点数算作人头牌，A和数字牌分别给多少基础筹码？",
+      "Balatro中Card Ranks点数能用力量Strength塔罗牌提升吗？"
+    ]
+  },
+  {
+    "id": "balatro_672",
+    "title": "Card Sharp",
+    "zh_name": "老千",
+    "aliases": ["纸牌老千", "重复牌型3倍"],
+    "zh_summary": "罕见小丑牌，若本回合中已打出过相同扑克牌型，则提供X3乘倍率。",
+    "queries": [
+      "老千小丑牌怎么触发X3乘倍率？",
+      "同一回合第二次打出相同牌型就给X3倍的是哪张小丑？",
+      "Card Sharp打高牌或对子流时遇到Boss“只准打一种牌型”怎么办？"
+    ]
+  },
+  {
+    "id": "balatro_594",
+    "title": "Card Suits",
+    "zh_name": "卡牌花色",
+    "aliases": ["四种花色", "红桃黑桃方块梅花"],
+    "zh_summary": "标准52张扑克牌组中的四种基础花色机制：黑桃、红桃、梅花与方块。",
+    "queries": [
+      "小丑牌里有哪几种扑克花色，花色小丑怎么对应？",
+      "红桃黑桃梅花方块怎么靠塔罗牌统一改成单花色？",
+      "Card Suits在模糊小丑Smeared Joker影响下怎么判定同花？"
+    ]
+  },
+  {
+    "id": "balatro_825",
+    "title": "Cartomancer",
+    "zh_name": "纸牌占卜师",
+    "aliases": ["占卜师", "进盲送塔罗"],
+    "zh_summary": "罕见小丑牌，每当选择盲注时，生成1张塔罗牌（需消耗牌槽位有空余）。",
+    "queries": [
+      "纸牌占卜师小丑牌效果是什么？",
+      "每次选盲注就免费送一张塔罗牌的是哪张小丑？",
+      "Cartomancer配合佩尔科Perkeo或蓝图Blueprint能多产塔罗牌吗？"
+    ]
+  },
+  {
+    "id": "balatro_2119",
+    "title": "Cartomancy",
+    "zh_name": "占卜术",
+    "aliases": ["全塔罗牌成就", "纸牌占卜师解锁成就"],
+    "zh_summary": "在图鉴中发现全部塔罗牌后解锁的成就，同时与“纸牌占卜师”共享解锁条件。",
+    "queries": [
+      "Cartomancy成就要怎么解锁？",
+      "发现图鉴里所有塔罗牌解锁哪个成就和小丑牌？",
+      "全塔罗成就Cartomancy需要集齐多少张Tarot卡？"
+    ]
+  },
+  {
+    "id": "balatro_732",
+    "title": "Castle",
+    "zh_name": "城堡",
+    "aliases": ["弃牌花色加筹码", "城堡小丑"],
+    "zh_summary": "罕见小丑牌，每弃掉一张指定花色的牌自身永久+3筹码，指定花色每回合更换。",
+    "queries": [
+      "城堡小丑牌是怎么叠筹码的？",
+      "每回合变一个花色、弃该花色牌就永久加3筹码的是哪张小丑？",
+      "Castle在模糊小丑Smeared Joker或方格牌组Checkered Deck里怎么触发？"
+    ]
+  },
+  {
+    "id": "balatro_666",
+    "title": "Cavendish",
+    "zh_name": "卡文迪什",
+    "aliases": ["大香蕉", "卡文", "3倍香蕉"],
+    "zh_summary": "普通小丑牌（需“大麦克”自毁后才解锁入池），提供X3乘倍率，回合结束有1/1000几率自毁。",
+    "queries": [
+      "卡文迪什大香蕉怎么才能在商店刷出来？",
+      "提供X3乘倍率但有千分之一概率炸掉的香蕉叫什么？",
+      "Cavendish需要Gros Michel大麦克毁掉后才会出吗，和六六大顺怎么算？"
+    ]
+  },
+  {
+    "id": "balatro_704",
+    "title": "Ceremonial Dagger",
+    "zh_name": "仪式匕首",
+    "aliases": ["匕首", "吃小丑加倍率", "献祭匕首"],
+    "zh_summary": "罕见小丑牌，选择盲注时摧毁右侧小丑牌，并将其售价的双倍永久加到自身倍率上。",
+    "queries": [
+      "仪式匕首小丑牌效果是什么，吃哪一侧的牌？",
+      "进盲注时把右边小丑吃掉并把双倍卖价加进倍率的是哪张小丑？",
+      "Ceremonial Dagger放在永恒Eternal小丑左边会触发效果吗？"
+    ]
+  },
+  {
+    "id": "balatro_1129",
+    "title": "Ceres",
+    "zh_name": "谷神星",
+    "aliases": ["同花葫芦星球牌", "谷神"],
+    "zh_summary": "隐藏星球牌，使用后使“同花葫芦”牌型升1级，增加+4倍率与+40筹码。",
+    "queries": [
+      "谷神星升级哪个牌型，加多少筹码和倍率？",
+      "怎么在商店里解锁并刷出升同花葫芦的谷神星？",
+      "Ceres星球牌对应的Flush House基础分和成长值是多少？"
+    ]
+  },
+  {
+    "id": "balatro_822",
+    "title": "Certificate",
+    "zh_name": "证书",
+    "aliases": ["送蜡封牌", "发证小丑"],
+    "zh_summary": "罕见小丑牌，每回合开始时往手牌中随机添加一张带有随机蜡封的扑克牌。",
+    "queries": [
+      "证书小丑牌有什么效果？",
+      "每回合开局往手里塞一张带随机蜡封扑克牌的是哪张小丑？",
+      "Certificate配合全息影像Hologram或蓝图Blueprint能每回合多拿蜡封牌吗？"
+    ]
+  },
+  {
+    "id": "balatro_1771",
+    "title": "Cerulean Bell",
+    "zh_name": "蔚蓝钟铃",
+    "aliases": ["强选牌Boss", "蓝铃铛", "青色铃"],
+    "zh_summary": "底注8终极Boss盲注之一，会强制选中玩家手牌中的1张牌且无法取消选择。",
+    "queries": [
+      "蔚蓝钟铃Boss盲注的机制是什么？",
+      "一直强行锁住我手里一张牌逼我选中的底注8 Boss叫什么？",
+      "打Cerulean Bell时怎么利用弃牌或死亡塔罗Death处理被强选的废牌？"
+    ]
+  },
+  {
+    "id": "balatro_512",
+    "title": "Challenge Decks",
+    "zh_name": "挑战牌组",
+    "aliases": ["挑战模式", "20个挑战"],
+    "zh_summary": "拥有特殊开局牌库或限制规则的20个挑战关卡，用以考验玩家在特定条件下的构筑能力。",
+    "queries": [
+      "小丑牌的挑战模式怎么解锁，总共有多少个挑战？",
+      "带有特殊开局限制和固定永恒小丑的挑战模式叫什么？",
+      "Challenge Decks通关后会解锁新卡牌或贴纸吗？"
+    ]
+  },
+  {
+    "id": "balatro_742",
+    "title": "Chaos the Clown",
+    "zh_name": "混乱小丑",
+    "aliases": ["免费刷新小丑", "混乱", "白嫖刷新"],
+    "zh_summary": "普通小丑牌，每次进入商店时提供1次免费重随（刷新）机会。",
+    "queries": [
+      "混乱小丑有什么用？",
+      "每次进商店都能白嫖一次免费刷新的是哪张普通小丑？",
+      "Chaos the Clown配合重随打折优惠券或闪卡Flash Card怎么刷倍率？"
+    ]
+  },
+  {
+    "id": "balatro_1552",
+    "title": "Chaos Theory",
+    "zh_name": "混沌理论",
+    "aliases": ["Chaos Theory", "废案小丑"],
+    "zh_summary": "维基中收录的未实装或信息待定的神秘小丑牌条目，目前游戏正式版内无实际效果。",
+    "queries": [
+      "小丑牌里的Chaos Theory是什么卡，游戏里有吗？",
+      "维基上写着Unknown的混沌理论小丑牌是真的还是废案？",
+      "Balatro里的Chaos Theory和Chaos the Clown有关系吗？"
+    ]
+  },
+  {
+    "id": "balatro_2205",
+    "title": "Charm Tag",
+    "zh_name": "魅力标签",
+    "aliases": ["魔符标签", "超级秘术包标签", "白嫖塔罗包"],
+    "zh_summary": "跳过盲注获得的标签之一，立即免费获得并开启一个超级秘术包（含塔罗牌）。",
+    "queries": [
+      "魅力标签的效果是什么，能开什么包？",
+      "跳过盲注后免费给一个超级秘术包的是哪个标签？",
+      "Charm Tag开Mega Arcana Pack有机会出灵魂The Soul传奇小丑吗？"
+    ]
+  }
+]

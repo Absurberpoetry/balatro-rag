@@ -1,0 +1,902 @@
+[
+  {
+    "id": "balatro_1750",
+    "title": "The Arm",
+    "zh_name": "手臂",
+    "aliases": ["降级Boss", "降牌型等级盲注", "The Arm"],
+    "zh_summary": "Boss盲注，使你打出的每次牌型等级降低1级（最低降到1级）。",
+    "queries": [
+      "小丑牌里的Boss盲注手臂是什么效果？",
+      "打一次牌就把我的牌型等级降1级的Boss盲注叫什么？",
+      "The Arm Boss Blind 怎么应对？"
+    ]
+  },
+  {
+    "id": "balatro_1868",
+    "title": "The Chariot",
+    "zh_name": "战车",
+    "aliases": ["钢铁牌塔罗", "钢铁塔罗", "The Chariot"],
+    "zh_summary": "塔罗牌，可将1张选定牌增强为钢铁牌（留在手牌中提供×1.5倍率）。",
+    "queries": [
+      "小丑牌塔罗牌战车有什么用？",
+      "能把扑克牌变成钢铁牌的塔罗牌叫什么？",
+      "The Chariot 塔罗牌配男爵流怎么用？"
+    ]
+  },
+  {
+    "id": "balatro_1752",
+    "title": "The Club",
+    "zh_name": "梅花",
+    "aliases": ["禁梅花Boss", "削梅花盲注", "The Club"],
+    "zh_summary": "Boss盲注，本回合所有梅花花色牌均被削弱，无法计分与触发效果。",
+    "queries": [
+      "小丑牌Boss盲注梅花的效果是什么？",
+      "会让所有梅花牌全部失效的Boss盲注是哪个？",
+      "The Club Boss Blind 削弱哪些牌？"
+    ]
+  },
+  {
+    "id": "balatro_1877",
+    "title": "The Devil",
+    "zh_name": "恶魔",
+    "aliases": ["魔鬼", "黄金牌塔罗", "The Devil"],
+    "zh_summary": "塔罗牌，可将1张选定牌增强为黄金牌（回合结束仍在手牌时获得$3）。",
+    "queries": [
+      "小丑牌塔罗牌恶魔怎么用？",
+      "把一张牌变成黄金牌的经济塔罗牌叫什么？",
+      "The Devil 塔罗牌和点金术怎么配合？"
+    ]
+  },
+  {
+    "id": "balatro_785",
+    "title": "The Duo",
+    "zh_name": "二重奏",
+    "aliases": ["双人组", "对子乘2", "The Duo"],
+    "zh_summary": "稀有小丑牌，若打出的牌包含对子，则提供×2倍率。",
+    "queries": [
+      "小丑牌二重奏怎么解锁和触发？",
+      "打出包含对子的牌型就给×2倍率的稀有小丑叫什么？",
+      "The Duo 小丑牌玩两对或葫芦能触发吗？"
+    ]
+  },
+  {
+    "id": "balatro_1859",
+    "title": "The Emperor",
+    "zh_name": "皇帝",
+    "aliases": ["造塔罗的牌", "双塔罗", "The Emperor"],
+    "zh_summary": "塔罗牌，在消耗牌槽位生成最多2张随机塔罗牌（不含皇帝自身）。",
+    "queries": [
+      "小丑牌塔罗牌皇帝有什么效果？",
+      "一次能开出两张随机塔罗牌的塔罗牌叫什么？",
+      "The Emperor 和愚者塔罗牌可以连刷吗？"
+    ]
+  },
+  {
+    "id": "balatro_1856",
+    "title": "The Empress",
+    "zh_name": "皇后",
+    "aliases": ["女皇", "倍率牌塔罗", "The Empress"],
+    "zh_summary": "塔罗牌，可将最多2张选定牌增强为倍率牌（计分时+4倍率）。",
+    "queries": [
+      "小丑牌里的塔罗牌皇后有什么效果？",
+      "能把两张牌变成加4倍率增强牌的塔罗牌是什么？",
+      "The Empress 塔罗牌值得拿吗？"
+    ]
+  },
+  {
+    "id": "balatro_1758",
+    "title": "The Eye",
+    "zh_name": "眼睛",
+    "aliases": ["不能重复牌型Boss", "禁用重复牌型", "The Eye"],
+    "zh_summary": "Boss盲注，本回合内不能重复打出相同的扑克牌型。",
+    "queries": [
+      "小丑牌Boss盲注眼睛有什么限制？",
+      "同一回合不能打两次相同牌型的Boss叫什么？",
+      "遇到 The Eye Boss Blind 单一牌型流怎么打？"
+    ]
+  },
+  {
+    "id": "balatro_754",
+    "title": "The Family",
+    "zh_name": "一家人",
+    "aliases": ["一家亲", "家族", "四条乘4", "The Family"],
+    "zh_summary": "稀有小丑牌，若打出的牌包含四条，则提供×4倍率。",
+    "queries": [
+      "小丑牌一家人怎么解锁？",
+      "牌型包含四条就给×4倍率的稀有小丑叫什么？",
+      "The Family 和五条同花五条能同时触发吗？"
+    ]
+  },
+  {
+    "id": "balatro_1754",
+    "title": "The Fish",
+    "zh_name": "鱼",
+    "aliases": ["出牌后暗抽Boss", "背面抽牌", "The Fish"],
+    "zh_summary": "Boss盲注，每次出牌后新抽取的牌全部背面朝上。",
+    "queries": [
+      "小丑牌Boss盲注鱼的机制是什么？",
+      "每次打完一手牌之后抽上来的牌全翻面的Boss叫什么？",
+      "The Fish Boss Blind 弃牌会面朝下吗？"
+    ]
+  },
+  {
+    "id": "balatro_1765",
+    "title": "The Flint",
+    "zh_name": "燧石",
+    "aliases": ["基础数值减半Boss", "折半Boss", "The Flint"],
+    "zh_summary": "Boss盲注，本回合所有牌型的基础筹码和基础倍率均减半。",
+    "queries": [
+      "小丑牌Boss盲注燧石会削弱什么？",
+      "把牌型基础筹码和倍率都砍半的Boss盲注叫什么？",
+      "The Flint Boss Blind 对依赖星球牌等级的流派影响大吗？"
+    ]
+  },
+  {
+    "id": "balatro_1847",
+    "title": "The Fool",
+    "zh_name": "愚者",
+    "aliases": ["复制塔罗", "复制星球", "The Fool"],
+    "zh_summary": "塔罗牌，生成本局上一张使用过的塔罗牌或星球牌（不含愚者自身）。",
+    "queries": [
+      "小丑牌里的愚者塔罗牌怎么用最好？",
+      "能复制上一张用过的塔罗或星球牌的卡牌叫什么？",
+      "The Fool 会复制幻灵牌吗？"
+    ]
+  },
+  {
+    "id": "balatro_1753",
+    "title": "The Goad",
+    "zh_name": "刺棒",
+    "aliases": ["挑衅", "禁黑桃Boss", "削黑桃", "The Goad"],
+    "zh_summary": "Boss盲注，本回合所有黑桃花色牌均被削弱。",
+    "queries": [
+      "小丑牌Boss盲注刺棒有什么效果？",
+      "会让全部黑桃牌失效不计分的Boss叫什么？",
+      "The Goad Boss Blind 怎么破？"
+    ]
+  },
+  {
+    "id": "balatro_1874",
+    "title": "The Hanged Man",
+    "zh_name": "倒吊人",
+    "aliases": ["吊人", "删牌塔罗", "The Hanged Man"],
+    "zh_summary": "塔罗牌，可从牌组中永久销毁最多2张选定扑克牌。",
+    "queries": [
+      "小丑牌塔罗牌倒吊人为什么这么强？",
+      "能够直接删掉手里两张杂牌的塔罗牌叫什么？",
+      "The Hanged Man 怎么配合滤牌流？"
+    ]
+  },
+  {
+    "id": "balatro_1763",
+    "title": "The Head",
+    "zh_name": "头",
+    "aliases": ["首级", "禁红桃Boss", "削红心", "The Head"],
+    "zh_summary": "Boss盲注，本回合所有红桃花色牌均被削弱。",
+    "queries": [
+      "小丑牌Boss盲注头的效果是什么？",
+      "把所有红桃牌全部削弱不触发的Boss盲注是哪个？",
+      "The Head Boss Blind 对血石流克制很大吗？"
+    ]
+  },
+  {
+    "id": "balatro_1871",
+    "title": "The Hermit",
+    "zh_name": "隐士",
+    "aliases": ["金钱翻倍塔罗", "翻倍哥", "The Hermit"],
+    "zh_summary": "塔罗牌，使玩家当前金钱翻倍（最多额外获得$20）。",
+    "queries": [
+      "小丑牌塔罗牌隐士最多能赚多少钱？",
+      "让当前金币翻倍但上限给20块的塔罗牌叫什么？",
+      "The Hermit 什么时候用最赚？"
+    ]
+  },
+  {
+    "id": "balatro_1862",
+    "title": "The Hierophant",
+    "zh_name": "教皇",
+    "aliases": ["奖励牌塔罗", "加筹码塔罗", "The Hierophant"],
+    "zh_summary": "塔罗牌，可将最多2张选定牌增强为奖励牌（计分时+30筹码）。",
+    "queries": [
+      "小丑牌塔罗牌教皇有什么效果？",
+      "能把两张牌变成加30筹码奖励牌的塔罗牌叫什么？",
+      "The Hierophant 增强效果和倍率牌比哪个前期强？"
+    ]
+  },
+  {
+    "id": "balatro_1853",
+    "title": "The High Priestess",
+    "zh_name": "女祭司",
+    "aliases": ["造星球牌", "双星球塔罗", "The High Priestess"],
+    "zh_summary": "塔罗牌，在消耗牌槽位生成最多2张随机已解锁星球牌。",
+    "queries": [
+      "小丑牌女祭司塔罗牌能出隐藏星球牌吗？",
+      "可以生成两张随机星球牌的塔罗牌叫什么？",
+      "The High Priestess 配合星座小丑怎么样？"
+    ]
+  },
+  {
+    "id": "balatro_1746",
+    "title": "The Hook",
+    "zh_name": "钩子",
+    "aliases": ["钩子Boss", "随机弃2张", "The Hook"],
+    "zh_summary": "Boss盲注，每次出牌时会随机弃掉手牌中的2张牌。",
+    "queries": [
+      "小丑牌Boss盲注钩子的机制怎么算？",
+      "每打一手牌就随机把手里两张牌弃掉的Boss叫什么？",
+      "The Hook Boss Blind 会触发紫封吗？"
+    ]
+  },
+  {
+    "id": "balatro_1748",
+    "title": "The House",
+    "zh_name": "房屋",
+    "aliases": ["房子", "起手暗牌Boss", "The House"],
+    "zh_summary": "Boss盲注，本回合首次抽取的起手手牌全部背面朝上。",
+    "queries": [
+      "小丑牌Boss盲注房屋有什么效果？",
+      "开局起手摸的牌全都背面朝上的Boss盲注叫什么？",
+      "The House Boss Blind 怎么判断手牌点数花色？"
+    ]
+  },
+  {
+    "id": "balatro_784",
+    "title": "The Idol",
+    "zh_name": "偶像",
+    "aliases": ["偶像小丑", "神像", "The Idol"],
+    "zh_summary": "罕见小丑牌，打出指定点数与花色的牌计分时提供×2倍率，目标牌每回合变化。",
+    "queries": [
+      "小丑牌偶像怎么解锁和使用？",
+      "每回合指定一种点数花色牌给×2倍率的无尽神卡叫什么？",
+      "The Idol 为什么必须先修剪牌库成纯色同点数？"
+    ]
+  },
+  {
+    "id": "balatro_1865",
+    "title": "The Lovers",
+    "zh_name": "恋人",
+    "aliases": ["万能牌塔罗", "情人", "The Lovers"],
+    "zh_summary": "塔罗牌，可将1张选定牌增强为万能牌（同时视为所有花色）。",
+    "queries": [
+      "小丑牌塔罗牌恋人有什么用？",
+      "能把一张牌变成万能花色牌的塔罗牌叫什么？",
+      "The Lovers 增强的万能牌遇到禁花色Boss会失效吗？"
+    ]
+  },
+  {
+    "id": "balatro_1850",
+    "title": "The Magician",
+    "zh_name": "魔术师",
+    "aliases": ["幸运牌塔罗", "The Magician"],
+    "zh_summary": "塔罗牌，可将最多2张选定牌增强为幸运牌（概率+20倍率或+$20）。",
+    "queries": [
+      "小丑牌塔罗牌魔术师有什么效果？",
+      "可以把两张牌变成幸运牌的塔罗牌叫什么？",
+      "The Magician 配合六六大顺和幸运猫强吗？"
+    ]
+  },
+  {
+    "id": "balatro_1757",
+    "title": "The Manacle",
+    "zh_name": "手铐",
+    "aliases": ["减手牌上限Boss", "The Manacle"],
+    "zh_summary": "Boss盲注，本回合手牌上限-1。",
+    "queries": [
+      "小丑牌Boss盲注手铐的效果是什么？",
+      "让手牌上限减少1张的Boss盲注叫什么？",
+      "The Manacle Boss Blind 对男爵钢铁流有什么影响？"
+    ]
+  },
+  {
+    "id": "balatro_1766",
+    "title": "The Mark",
+    "zh_name": "印记",
+    "aliases": ["人头牌暗抽Boss", "标记", "The Mark"],
+    "zh_summary": "Boss盲注，本回合所有人头牌（J/Q/K）均背面朝上抽取。",
+    "queries": [
+      "小丑牌Boss盲注印记的作用是什么？",
+      "所有JQK人头牌都会背面朝上摸上来的Boss叫什么？",
+      "The Mark Boss Blind 配合空想性错视会怎样？"
+    ]
+  },
+  {
+    "id": "balatro_1886",
+    "title": "The Moon",
+    "zh_name": "月亮",
+    "aliases": ["转梅花塔罗", "变梅花", "The Moon"],
+    "zh_summary": "塔罗牌，可将最多3张选定牌的花色转变为梅花。",
+    "queries": [
+      "小丑牌塔罗牌月亮是改什么花色的？",
+      "能把三张牌都改成梅花的塔罗牌叫什么？",
+      "The Moon 塔罗牌怎么配合黑板或玛瑙玛瑙小丑？"
+    ]
+  },
+  {
+    "id": "balatro_1759",
+    "title": "The Mouth",
+    "zh_name": "巨口",
+    "aliases": ["嘴巴", "单一牌型Boss", "The Mouth"],
+    "zh_summary": "Boss盲注，本回合只能打出一种扑克牌型（以首手打出牌型为准）。",
+    "queries": [
+      "小丑牌Boss盲注巨口有什么限制？",
+      "第一手打了什么牌型之后整轮都只能打这个牌型的Boss叫什么？",
+      "The Mouth Boss Blind 打了垫牌会怎么样？"
+    ]
+  },
+  {
+    "id": "balatro_1762",
+    "title": "The Needle",
+    "zh_name": "针",
+    "aliases": ["一手通关Boss", "一击必杀Boss", "The Needle"],
+    "zh_summary": "Boss盲注，本回合只能出1次牌（目标分数减半至1倍基础分）。",
+    "queries": [
+      "小丑牌Boss盲注针为什么只能出一次牌？",
+      "每回合只给一次出牌机会的Boss盲注叫什么？",
+      "The Needle Boss Blind 配合DNA或窃贼怎么结算？"
+    ]
+  },
+  {
+    "id": "balatro_1415",
+    "title": "The Omelette",
+    "zh_name": "煎蛋卷",
+    "aliases": ["蛋卷挑战", "五蛋挑战", "The Omelette"],
+    "zh_summary": "挑战牌组，禁用所有回合结束赚取金钱的方式（开局自带5张鸡蛋小丑）。",
+    "queries": [
+      "小丑牌挑战模式煎蛋卷怎么过？",
+      "开局给5个鸡蛋小丑且没有利息和通关赏金的挑战叫什么？",
+      "The Omelette 挑战靠什么赚钱和打分？"
+    ]
+  },
+  {
+    "id": "balatro_787",
+    "title": "The Order",
+    "zh_name": "秩序",
+    "aliases": ["序列", "顺子乘3", "The Order"],
+    "zh_summary": "稀有小丑牌，若打出的牌包含顺子，则提供×3倍率。",
+    "queries": [
+      "小丑牌秩序怎么解锁和触发？",
+      "打出包含顺子的牌就给×3倍率的稀有小丑牌叫什么？",
+      "The Order 玩同花顺的时候会一起触发吗？"
+    ]
+  },
+  {
+    "id": "balatro_1747",
+    "title": "The Ox",
+    "zh_name": "牛",
+    "aliases": ["公牛", "钱清零Boss", "The Ox"],
+    "zh_summary": "Boss盲注，打出本局使用次数最多的牌型时会将金钱清零（$0）。",
+    "queries": [
+      "小丑牌Boss盲注牛怎么触发钱归零？",
+      "打出最常用牌型就把钱变成0的Boss盲注叫什么？",
+      "The Ox Boss Blind 负资产时候打会回0吗？"
+    ]
+  },
+  {
+    "id": "balatro_1761",
+    "title": "The Pillar",
+    "zh_name": "支柱",
+    "aliases": ["用过牌削弱Boss", "The Pillar"],
+    "zh_summary": "Boss盲注，在本底注前面盲注中打出过的所有牌都会被削弱。",
+    "queries": [
+      "小丑牌Boss盲注支柱的效果是什么？",
+      "本底注小盲和大盲用过的牌到Boss全失效的是哪个盲注？",
+      "The Pillar Boss Blind 跳过小盲大盲有用吗？"
+    ]
+  },
+  {
+    "id": "balatro_1500",
+    "title": "The Plant",
+    "zh_name": "植物",
+    "aliases": ["禁人头Boss", "人头杀手", "The Plant"],
+    "zh_summary": "Boss盲注，本回合所有人头牌（J/Q/K）均被削弱。",
+    "queries": [
+      "小丑牌Boss盲注植物为什么克男爵和特里布莱？",
+      "让所有J、Q、K人头牌失效的Boss盲注叫什么？",
+      "The Plant Boss Blind 遇到怎么救场？"
+    ]
+  },
+  {
+    "id": "balatro_1450",
+    "title": "The Psychic",
+    "zh_name": "通灵",
+    "aliases": ["通灵者", "必须5张牌Boss", "The Psychic"],
+    "zh_summary": "Boss盲注，每次出牌必须打满5张牌才有效计分。",
+    "queries": [
+      "小丑牌Boss盲注通灵有什么规则？",
+      "强制每次必须出5张牌不然不计分的Boss盲注叫什么？",
+      "The Psychic Boss Blind 打高牌或对子怎么凑5张？"
+    ]
+  },
+  {
+    "id": "balatro_1760",
+    "title": "The Serpent",
+    "zh_name": "巨蟒",
+    "aliases": ["蛇", "固定抽3张Boss", "The Serpent"],
+    "zh_summary": "Boss盲注，每次出牌或弃牌后，固定抽取3张牌（可突破手牌上限）。",
+    "queries": [
+      "小丑牌Boss盲注巨蟒为什么在无尽模式反而是神器？",
+      "每次出牌或弃牌固定抽3张牌的Boss盲注叫什么？",
+      "The Serpent 怎么用来无限刷手牌上限冲naneinf？"
+    ]
+  },
+  {
+    "id": "balatro_542",
+    "title": "The Shop",
+    "zh_name": "商店",
+    "aliases": ["小丑牌商店", "Shop"],
+    "zh_summary": "核心游戏界面，击败盲注后可在此消费金钱购买小丑牌、消耗牌、优惠券与补充包。",
+    "queries": [
+      "小丑牌商店里都能买到哪些东西？",
+      "打完盲注后刷新卡牌、补充包和优惠券的地方有什么机制？",
+      "The Shop 重随费用怎么算？"
+    ]
+  },
+  {
+    "id": "balatro_1131",
+    "title": "The Soul",
+    "zh_name": "灵魂",
+    "aliases": ["灵魂幻灵牌", "出传奇的牌", "The Soul"],
+    "zh_summary": "稀有幻灵牌，使用后在有空位时生成1张传奇小丑牌（传奇小丑唯一获取途径）。",
+    "queries": [
+      "小丑牌幻灵牌灵魂在哪种包里能开出来？",
+      "唯一能开出传奇小丑牌的幻灵牌叫什么？",
+      "The Soul 幻灵牌需要小丑槽位有空位吗？"
+    ]
+  },
+  {
+    "id": "balatro_1883",
+    "title": "The Star",
+    "zh_name": "星星",
+    "aliases": ["转方片塔罗", "变方块", "The Star"],
+    "zh_summary": "塔罗牌，可将最多3张选定牌的花色转变为方片。",
+    "queries": [
+      "小丑牌塔罗牌星星有什么用？",
+      "把最多三张扑克牌变成方片的塔罗牌叫什么？",
+      "The Star 塔罗牌怎么配合方片流小丑？"
+    ]
+  },
+  {
+    "id": "balatro_1889",
+    "title": "The Sun",
+    "zh_name": "太阳",
+    "aliases": ["转红桃塔罗", "变红心", "The Sun"],
+    "zh_summary": "塔罗牌，可将最多3张选定牌的花色转变为红桃。",
+    "queries": [
+      "小丑牌塔罗牌太阳是变什么花色的？",
+      "能将三张牌转换为红桃的塔罗牌叫什么？",
+      "The Sun 塔罗牌配合血石流好用吗？"
+    ]
+  },
+  {
+    "id": "balatro_1764",
+    "title": "The Tooth",
+    "zh_name": "牙齿",
+    "aliases": ["蛀牙", "出牌扣钱Boss", "The Tooth"],
+    "zh_summary": "Boss盲注，本回合每打出一张牌就会扣除$1。",
+    "queries": [
+      "小丑牌Boss盲注牙齿的效果是什么？",
+      "每打出一张牌就要扣1块钱的Boss盲注叫什么？",
+      "The Tooth Boss Blind 打完钱不够会扣成负数吗？"
+    ]
+  },
+  {
+    "id": "balatro_1880",
+    "title": "The Tower",
+    "zh_name": "高塔",
+    "aliases": ["石头牌塔罗", "The Tower"],
+    "zh_summary": "塔罗牌，可将1张选定牌增强为石头牌（+50筹码，无点数与花色）。",
+    "queries": [
+      "小丑牌塔罗牌高塔有什么作用？",
+      "能把牌变成+50筹码石头牌的塔罗牌叫什么？",
+      "The Tower 变出的石头牌计分怎么算？"
+    ]
+  },
+  {
+    "id": "balatro_788",
+    "title": "The Tribe",
+    "zh_name": "部落",
+    "aliases": ["同花乘2", "The Tribe"],
+    "zh_summary": "稀有小丑牌，若打出的牌包含同花，则提供×2倍率。",
+    "queries": [
+      "小丑牌部落怎么解锁？",
+      "牌型包含同花就给×2倍率的稀有小丑牌叫什么？",
+      "The Tribe 打同花葫芦或同花五条能吃满吗？"
+    ]
+  },
+  {
+    "id": "balatro_786",
+    "title": "The Trio",
+    "zh_name": "三重奏",
+    "aliases": ["三人组", "三条乘3", "The Trio"],
+    "zh_summary": "稀有小丑牌，若打出的牌包含三条，则提供×3倍率。",
+    "queries": [
+      "小丑牌三重奏怎么解锁和搭配？",
+      "包含三条就提供×3倍率的稀有小丑牌叫什么？",
+      "The Trio 打葫芦和四条也能触发吗？"
+    ]
+  },
+  {
+    "id": "balatro_1751",
+    "title": "The Wall",
+    "zh_name": "高墙",
+    "aliases": ["墙壁", "双倍分Boss", "超大盲注", "The Wall"],
+    "zh_summary": "Boss盲注，目标分数翻倍至基础盲注的4倍（普通Boss为2倍）。",
+    "queries": [
+      "小丑牌Boss盲注高墙目标分数是多少倍？",
+      "没有负面特效但过关分数特别高的超大Boss盲注叫什么？",
+      "The Wall Boss Blind 用奇科特或者导演剪辑怎么过？"
+    ]
+  },
+  {
+    "id": "balatro_1755",
+    "title": "The Water",
+    "zh_name": "水",
+    "aliases": ["0弃牌Boss", "禁弃牌", "The Water"],
+    "zh_summary": "Boss盲注，本回合开始时弃牌次数变为0。",
+    "queries": [
+      "小丑牌Boss盲注水有什么效果？",
+      "开局直接没有弃牌次数的Boss盲注叫什么？",
+      "The Water Boss Blind 遇到约里克或烧焦小丑怎么办？"
+    ]
+  },
+  {
+    "id": "balatro_1749",
+    "title": "The Wheel",
+    "zh_name": "车轮",
+    "aliases": ["概率暗牌Boss", "1/7翻面", "The Wheel"],
+    "zh_summary": "Boss盲注，本回合每7张牌中会有1张被背面朝上抽取。",
+    "queries": [
+      "小丑牌Boss盲注车轮有什么效果？",
+      "七分之一概率把抽上来的牌盖住翻面的Boss叫什么？",
+      "The Wheel Boss Blind 会受六六大顺小丑影响吗？"
+    ]
+  },
+  {
+    "id": "balatro_1081",
+    "title": "The Wheel of Fortune",
+    "zh_name": "命运之轮",
+    "aliases": ["四分之一赌狗牌", "白板转盘", "The Wheel of Fortune"],
+    "zh_summary": "塔罗牌，有1/4概率为1张随机小丑牌添加闪箔、镭射或多彩版本。",
+    "queries": [
+      "小丑牌命运之轮真的有1/4概率成功吗？",
+      "有四分之一几率给随机小丑牌贴闪箔镭射多彩的塔罗牌叫什么？",
+      "The Wheel of Fortune 为什么经常显示Nope？"
+    ]
+  },
+  {
+    "id": "balatro_1756",
+    "title": "The Window",
+    "zh_name": "窗户",
+    "aliases": ["橱窗", "禁方片Boss", "削方块", "The Window"],
+    "zh_summary": "Boss盲注，本回合所有方片花色牌均被削弱。",
+    "queries": [
+      "小丑牌Boss盲注窗户是削弱哪个花色？",
+      "会让所有方片牌失效不计分的Boss盲注叫什么？",
+      "The Window Boss Blind 怎么应对？"
+    ]
+  },
+  {
+    "id": "balatro_1890",
+    "title": "The World",
+    "zh_name": "世界",
+    "aliases": ["转黑桃塔罗", "变黑桃", "The World"],
+    "zh_summary": "塔罗牌，可将最多3张选定牌的花色转变为黑桃。",
+    "queries": [
+      "小丑牌塔罗牌世界是什么效果？",
+      "能把最多三张牌改成黑桃的塔罗牌叫什么？",
+      "The World 塔罗牌怎么配合箭头小丑？"
+    ]
+  },
+  {
+    "id": "balatro_781",
+    "title": "Throwback",
+    "zh_name": "复古",
+    "aliases": ["回溯", "跳盲注倍率", "Throwback"],
+    "zh_summary": "罕见小丑牌，本局每跳过1个盲注提供×0.25倍率（初始×1倍率）。",
+    "queries": [
+      "小丑牌复古怎么叠加倍率？",
+      "每跳过一个盲注就加×0.25倍率的罕见小丑叫什么？",
+      "Throwback 跳盲注流怎么玩才稳？"
+    ]
+  },
+  {
+    "id": "balatro_2112",
+    "title": "Tiny Hands",
+    "zh_name": "小手",
+    "aliases": ["袖珍手", "20张牌成就", "Tiny Hands"],
+    "zh_summary": "游戏成就，将你的牌组精简至20张或更少即可解锁。",
+    "queries": [
+      "小丑牌小手成就要怎么解锁？",
+      "把牌库删到20张以下解锁的是什么成就？",
+      "Tiny Hands 成就用废弃牌组是不是最好做？"
+    ]
+  },
+  {
+    "id": "balatro_697",
+    "title": "To Do List",
+    "zh_name": "待办事项",
+    "aliases": ["任务清单", "待办", "To Do List"],
+    "zh_summary": "普通小丑牌，打出指定牌型时获得$4，回合结束时指定牌型随机变更。",
+    "queries": [
+      "小丑牌待办事项前期好用吗？",
+      "每回合指定一个牌型打出来就给4块钱的普通小丑叫什么？",
+      "To Do List 会随机到隐藏牌型吗？"
+    ]
+  },
+  {
+    "id": "balatro_799",
+    "title": "To the Moon",
+    "zh_name": "冲向月球",
+    "aliases": ["奔向月球", "登月", "翻倍利息", "To the Moon"],
+    "zh_summary": "罕见小丑牌，回合结束时每拥有$5额外获得$1利息。",
+    "queries": [
+      "小丑牌冲向月球效果是什么？",
+      "能让每5块钱额外多拿1块利息的经济小丑叫什么？",
+      "To the Moon 配合利息上限优惠券一回合能赚多少？"
+    ]
+  },
+  {
+    "id": "balatro_2214",
+    "title": "Top-up Tag",
+    "zh_name": "补充标签",
+    "aliases": ["补货标签", "充值标签", "Top-up Tag"],
+    "zh_summary": "跳过盲注标签，若小丑槽位有空余，立即生成最多2张普通小丑牌。",
+    "queries": [
+      "小丑牌补充标签跳过后给什么？",
+      "能直接白嫖最多两张普通小丑的标签叫什么？",
+      "Top-up Tag 小丑槽满了还会生成吗？"
+    ]
+  },
+  {
+    "id": "balatro_800",
+    "title": "Trading Card",
+    "zh_name": "交易卡",
+    "aliases": ["集换式卡牌", "弃一删一", "Trading Card"],
+    "zh_summary": "罕见小丑牌，每回合第一次弃牌若仅有1张牌，则销毁该牌并获得$3。",
+    "queries": [
+      "小丑牌交易卡怎么既删牌又赚钱？",
+      "第一手只弃一张牌就能销毁它并给3块钱的小丑叫什么？",
+      "Trading Card 怎么配合全息影像或凯恩小丑？"
+    ]
+  },
+  {
+    "id": "balatro_1148",
+    "title": "Trance",
+    "zh_name": "入迷",
+    "aliases": ["蓝封幻灵牌", "蓝色蜡封", "Trance"],
+    "zh_summary": "幻灵牌，为手牌中1张选定牌添加蓝色蜡封（回合结束留在手牌生成对应星球牌）。",
+    "queries": [
+      "小丑牌幻灵牌入迷有什么效果？",
+      "可以给扑克牌贴上蓝色蜡封的幻灵牌叫什么？",
+      "Trance 贴完蓝封配合哑剧演员怎么刷星球牌？"
+    ]
+  },
+  {
+    "id": "balatro_791",
+    "title": "Triboulet",
+    "zh_name": "特里布莱",
+    "aliases": ["KQ乘2", "传奇KQ", "Triboulet"],
+    "zh_summary": "传奇小丑牌，打出的K和Q在计分时各自提供×2倍率。",
+    "queries": [
+      "小丑牌特里布莱怎么获得和构筑阵容？",
+      "打出的K和Q每张计分都给×2倍率的传奇小丑叫什么？",
+      "Triboulet 配合喜与悲和蓝图怎么打同花五条？"
+    ]
+  },
+  {
+    "id": "balatro_755",
+    "title": "Troubadour",
+    "zh_name": "游吟诗人",
+    "aliases": ["吟游诗人", "手牌上限+2", "Troubadour"],
+    "zh_summary": "罕见小丑牌，手牌上限+2，每回合出牌次数-1。",
+    "queries": [
+      "小丑牌游吟诗人有什么优缺点？",
+      "加2手牌上限但减1次出牌次数的罕见小丑叫什么？",
+      "Troubadour 适合顺子流还是男爵钢铁流？"
+    ]
+  },
+  {
+    "id": "balatro_815",
+    "title": "Turtle Bean",
+    "zh_name": "乌龟豆",
+    "aliases": ["黑龟豆", "黑豆", "Turtle Bean"],
+    "zh_summary": "罕见小丑牌，手牌上限+5，每回合结束后该加成减少1。",
+    "queries": [
+      "小丑牌乌龟豆加成归零后会怎样？",
+      "一开始加5手牌上限但每回合减1的食物小丑叫什么？",
+      "Turtle Bean 能不能用深红之心或挑战Bug卡出永久手牌上限？"
+    ]
+  },
+  {
+    "id": "balatro_3043",
+    "title": "Tutorial",
+    "zh_name": "新手教程",
+    "aliases": ["教学关卡", "金宝引导", "Tutorial"],
+    "zh_summary": "首次开始游戏时触发的新手引导，由吉祥物金宝介绍出牌、算分与商店基础玩法。",
+    "queries": [
+      "小丑牌新手教程怎么重玩或跳过？",
+      "第一次开局金宝教你怎么打牌的引导包含哪些内容？",
+      "Balatro Tutorial 种子是不是固定的？"
+    ]
+  },
+  {
+    "id": "balatro_1456",
+    "title": "Typecast",
+    "zh_name": "模式转换",
+    "aliases": ["老一套", "定型", "Typecast"],
+    "zh_summary": "挑战牌组，击败底注4Boss后所有小丑牌变为永恒，且小丑槽位降为0。",
+    "queries": [
+      "小丑牌挑战模式转换怎么通关？",
+      "打完第4底注后所有小丑变永恒且槽位清零的挑战叫什么？",
+      "Typecast 挑战在底注4前可以用负片突破槽位限制吗？"
+    ]
+  },
+  {
+    "id": "balatro_1979",
+    "title": "Uncommon Jokers",
+    "zh_name": "罕见小丑牌",
+    "aliases": ["绿牌", "罕见稀有度", "Uncommon"],
+    "zh_summary": "小丑牌稀有度分类之一，随机生成小丑牌时有25%概率为罕见小丑。",
+    "queries": [
+      "小丑牌里罕见小丑出现的概率是多少？",
+      "绿色稀有度的罕见小丑牌有哪些核心强卡？",
+      "Uncommon Jokers 和棒球卡小丑有什么联动？"
+    ]
+  },
+  {
+    "id": "balatro_1703",
+    "title": "Uncommon Tag",
+    "zh_name": "罕见标签",
+    "aliases": ["免费绿牌标签", "罕见小丑标签", "Uncommon Tag"],
+    "zh_summary": "跳过盲注标签，使下一家商店必定出现1张免费的罕见小丑牌。",
+    "queries": [
+      "小丑牌跳过给的罕见标签有什么效果？",
+      "能让下个商店白拿一张罕见小丑牌的标签叫什么？",
+      "Uncommon Tag 出来的免费小丑在高赌注会带贴纸吗？"
+    ]
+  },
+  {
+    "id": "balatro_3709",
+    "title": "Unlockables",
+    "zh_name": "可解锁内容",
+    "aliases": ["图鉴解锁", "解锁条件", "Unlockables"],
+    "zh_summary": "游戏收集与解锁机制，包含小丑牌、牌组、优惠券与赌注的解锁状态及条件。",
+    "queries": [
+      "小丑牌全图鉴怎么快速解锁？",
+      "在挑战模式或输入种子局能完成小丑牌解锁条件吗？",
+      "Balatro Unlockables 一键全解锁按钮在哪里？"
+    ]
+  },
+  {
+    "id": "balatro_3363",
+    "title": "Update 0.8.2",
+    "zh_name": "0.8.2版本更新",
+    "aliases": ["早期测试版0.8.2", "Update 0.8.2"],
+    "zh_summary": "《小丑牌》首个公开测试版本，于2023年6月5日发布。",
+    "queries": [
+      "小丑牌0.8.2版本是什么时候发布的？",
+      "Balatro 最早的公开测试版本有哪些改动？",
+      "Update 0.8.2 更新日志内容是什么？"
+    ]
+  },
+  {
+    "id": "balatro_3361",
+    "title": "Update 0.8.3b",
+    "zh_name": "0.8.3b版本更新",
+    "aliases": ["测试补丁0.8.3b", "Update 0.8.3b"],
+    "zh_summary": "《小丑牌》早期测试版0.8.3b更新日志与平衡性调整记录。",
+    "queries": [
+      "小丑牌0.8.3b版本更新了什么？",
+      "Balatro 测试版 0.8.3b 有哪些数值改动？",
+      "Update 0.8.3b 更新日志详情"
+    ]
+  },
+  {
+    "id": "balatro_3360",
+    "title": "Update 0.8.3c",
+    "zh_name": "0.8.3c版本更新",
+    "aliases": ["测试补丁0.8.3c", "Update 0.8.3c"],
+    "zh_summary": "《小丑牌》早期测试版0.8.3c更新日志与问题修复记录。",
+    "queries": [
+      "小丑牌0.8.3c版本改动了什么内容？",
+      "Balatro 0.8.3c 补丁修复了哪些问题？",
+      "Update 0.8.3c 版本日志查询"
+    ]
+  },
+  {
+    "id": "balatro_3359",
+    "title": "Update 0.8.4",
+    "zh_name": "0.8.4版本更新",
+    "aliases": ["测试版0.8.4", "Update 0.8.4"],
+    "zh_summary": "《小丑牌》早期测试版0.8.4更新日志与机制调整记录。",
+    "queries": [
+      "小丑牌0.8.4版本有哪些重大改动？",
+      "Balatro 测试服 0.8.4 补丁说明是什么？",
+      "Update 0.8.4 更新了哪些小丑牌？"
+    ]
+  },
+  {
+    "id": "balatro_3358",
+    "title": "Update 0.8.4b",
+    "zh_name": "0.8.4b版本更新",
+    "aliases": ["测试补丁0.8.4b", "Update 0.8.4b"],
+    "zh_summary": "《小丑牌》早期测试版0.8.4b更新日志与修复记录。",
+    "queries": [
+      "小丑牌0.8.4b版本更新内容是什么？",
+      "Balatro 0.8.4b 补丁修改了哪些内容？",
+      "Update 0.8.4b 更新日志"
+    ]
+  },
+  {
+    "id": "balatro_3357",
+    "title": "Update 0.8.4c",
+    "zh_name": "0.8.4c版本更新",
+    "aliases": ["测试补丁0.8.4c", "Update 0.8.4c"],
+    "zh_summary": "《小丑牌》早期测试版0.8.4c更新日志与细节优化记录。",
+    "queries": [
+      "小丑牌0.8.4c版本改了什么？",
+      "Balatro 0.8.4c 补丁说明有哪些内容？",
+      "Update 0.8.4c 更新记录查询"
+    ]
+  },
+  {
+    "id": "balatro_3356",
+    "title": "Update 0.8.5",
+    "zh_name": "0.8.5版本更新",
+    "aliases": ["测试版0.8.5", "Update 0.8.5"],
+    "zh_summary": "《小丑牌》早期测试版0.8.5更新日志与平衡性改动记录。",
+    "queries": [
+      "小丑牌0.8.5版本更新了什么新内容？",
+      "Balatro 0.8.5 测试版补丁说明是什么？",
+      "Update 0.8.5 更新日志详情"
+    ]
+  },
+  {
+    "id": "balatro_3355",
+    "title": "Update 0.8.5b",
+    "zh_name": "0.8.5b版本更新",
+    "aliases": ["测试补丁0.8.5b", "Update 0.8.5b"],
+    "zh_summary": "《小丑牌》早期测试版0.8.5b更新日志与漏洞修复记录。",
+    "queries": [
+      "小丑牌0.8.5b版本更新内容有哪些？",
+      "Balatro 0.8.5b 修复了什么Bug？",
+      "Update 0.8.5b 补丁日志"
+    ]
+  },
+  {
+    "id": "balatro_3354",
+    "title": "Update 0.8.6",
+    "zh_name": "0.8.6版本更新",
+    "aliases": ["免费试玩版0.8.6", "Demo 0.8.6", "Update 0.8.6"],
+    "zh_summary": "《小丑牌》0.8.6版本更新，上线免费试玩Demo（限玩最多50个回合）。",
+    "queries": [
+      "小丑牌0.8.6免费Demo试玩版有什么限制？",
+      "Balatro 哪一版更新发布了免费试玩版？",
+      "Update 0.8.6 更新内容是什么？"
+    ]
+  },
+  {
+    "id": "balatro_3353",
+    "title": "Update 0.8.6b",
+    "zh_name": "0.8.6b版本更新",
+    "aliases": ["试玩补丁0.8.6b", "Update 0.8.6b"],
+    "zh_summary": "《小丑牌》试玩版0.8.6b更新日志与问题修复记录。",
+    "queries": [
+      "小丑牌0.8.6b版本更新了什么？",
+      "Balatro 0.8.6b 补丁改动详情是什么？",
+      "Update 0.8.6b 更新日志"
+    ]
+  },
+  {
+    "id": "balatro_3352",
+    "title": "Update 0.8.6c",
+    "zh_name": "0.8.6c版本更新",
+    "aliases": ["试玩补丁0.8.6c", "Update 0.8.6c"],
+    "zh_summary": "《小丑牌》试玩版0.8.6c更新日志与平衡修复记录。",
+    "queries": [
+      "小丑牌0.8.6c版本有哪些改动？",
+      "Balatro 0.8.6c 补丁修复了什么问题？",
+      "Update 0.8.6c 更新记录"
+    ]
+  }
+]

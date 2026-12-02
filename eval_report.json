@@ -1,0 +1,37 @@
+{
+  "base_model": "BAAI/bge-m3",
+  "gpu": "NVIDIA L4 (22.0 GB)",
+  "epochs": 3,
+  "batch_size": 32,
+  "lr": 2e-05,
+  "loss": "MultipleNegativesRankingLoss (BatchSamplers.NO_DUPLICATES)",
+  "train_seconds": 317.6,
+  "dataset": {
+    "corpus_docs": 503,
+    "train_pairs": 1806,
+    "eval_pairs": 206,
+    "source": "https://balatrowiki.org (CC BY-NC-SA 3.0)"
+  },
+  "before": {
+    "recall@1": 0.6796,
+    "recall@3": 0.8204,
+    "recall@5": 0.8689,
+    "recall@10": 0.9078,
+    "mrr@10": 0.7584
+  },
+  "after": {
+    "recall@1": 0.8592,
+    "recall@3": 0.9612,
+    "recall@5": 0.9757,
+    "recall@10": 0.9903,
+    "mrr@10": 0.9101
+  },
+  "after_fp16": {
+    "recall@1": 0.8592,
+    "recall@3": 0.9612,
+    "recall@5": 0.9757,
+    "recall@10": 0.9903,
+    "mrr@10": 0.91,
+    "size_mb": 1099.3
+  }
+}

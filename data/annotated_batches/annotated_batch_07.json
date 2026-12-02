@@ -1,0 +1,638 @@
+[
+  {
+    "id": "balatro_3126",
+    "title": "Update 0.8.7",
+    "zh_name": "0.8.7 版本更新",
+    "aliases": ["0.8.7更新", "0.8.7补丁", "Update 0.8.7"],
+    "zh_summary": "新增跳过盲注获得的15种标签系统，并调整盲注为逐个选择挑战或跳过。",
+    "queries": [
+      "小丑牌0.8.7版本更新了什么内容？",
+      "《Balatro》是在哪个版本加入跳过盲注标签系统的？",
+      "Update 0.8.7 的15个Tags和盲注选择改动有哪些？"
+    ]
+  },
+  {
+    "id": "balatro_3351",
+    "title": "Update 0.8.7b",
+    "zh_name": "0.8.7b 版本更新",
+    "aliases": ["0.8.7b更新", "0.8.7b补丁", "Update 0.8.7b"],
+    "zh_summary": "修复底注10最终Boss盲注提前出现、投资标签失效及手铐小丑误触发等漏洞。",
+    "queries": [
+      "小丑牌0.8.7b版本修了哪些bug？",
+      "早期版本里投资标签卡住其他标签不生效是哪次更新修的？",
+      "Update 0.8.7b 修复 The Manacle 和 Matador 联动问题了吗？"
+    ]
+  },
+  {
+    "id": "balatro_3125",
+    "title": "Update 0.8.7c",
+    "zh_name": "0.8.7c 版本更新",
+    "aliases": ["0.8.7c更新", "0.8.7c补丁", "Update 0.8.7c"],
+    "zh_summary": "整体上调牌型加倍率小丑与花色加倍率小丑的倍率数值。",
+    "queries": [
+      "小丑牌0.8.7c版本有什么平衡性改动？",
+      "开心小丑、滑稽小丑和四花色小丑是哪个早期版本加强的？",
+      "Update 0.8.7c 对 Joker 的 +Mult 数值改了多少？"
+    ]
+  },
+  {
+    "id": "balatro_3379",
+    "title": "Update 0.8.8",
+    "zh_name": "0.8.8 版本更新",
+    "aliases": ["0.8.8更新", "0.8.8补丁", "Update 0.8.8"],
+    "zh_summary": "新增秘术补充包（含普通、巨型与超级三种规格）以替代原有塔罗牌抽取机制。",
+    "queries": [
+      "小丑牌0.8.8版本更新日志是什么？",
+      "秘术补充包和三种规格塔罗卡包是哪个版本实装的？",
+      "Update 0.8.8 新增的 Arcana Pack 有什么区别？"
+    ]
+  },
+  {
+    "id": "balatro_3459",
+    "title": "Update 0.9.0l-DEMO",
+    "zh_name": "0.9.0l-DEMO 测试版更新",
+    "aliases": ["0.9.0l试玩版", "0.9.0l更新", "Update 0.9.0l-DEMO"],
+    "zh_summary": "调整星球牌卡面背景色，并重做望远镜与水晶球等优惠券效果。",
+    "queries": [
+      "0.9.0l-DEMO 测试版改了哪些优惠券效果？",
+      "望远镜优惠券改成必出最常打出牌型星球牌是哪个Demo版本？",
+      "Update 0.9.0l-DEMO 中 Planet cards 和 Telescope 有什么变化？"
+    ]
+  },
+  {
+    "id": "balatro_3113",
+    "title": "Update 0.9.0m-DEMO",
+    "zh_name": "0.9.0m-DEMO 测试版更新",
+    "aliases": ["0.9.0m试玩版", "0.9.0m更新", "Update 0.9.0m-DEMO"],
+    "zh_summary": "2023年9月21日发布的Demo测试版本，目前Wiki暂未收录具体更新日志。",
+    "queries": [
+      "小丑牌 0.9.0m-DEMO 版本是什么时候发布的？",
+      "0.9.0m 试玩版有没有具体的改动记录？",
+      "Update 0.9.0m-DEMO 为什么没有 patch notes？"
+    ]
+  },
+  {
+    "id": "balatro_3349",
+    "title": "Update 0.9.0n-DEMO",
+    "zh_name": "0.9.0n-DEMO 测试版更新",
+    "aliases": ["0.9.0n试玩版", "0.9.0n更新", "Update 0.9.0n-DEMO"],
+    "zh_summary": "调整五条与同花葫芦的基础分及成长幅度，并微调模版小丑与DNA文本说明。",
+    "queries": [
+      "0.9.0n-DEMO 更新对五条和同花葫芦做了什么调整？",
+      "哪个Demo版本把同花葫芦的起步分调成了200x20？",
+      "Update 0.9.0n-DEMO 对 Joker Stencil 和 Clearance Sale 改了什么？"
+    ]
+  },
+  {
+    "id": "balatro_3348",
+    "title": "Update 0.9.0q-DEMO",
+    "zh_name": "0.9.0q-DEMO 测试版更新",
+    "aliases": ["0.9.0q试玩版", "0.9.0q更新", "Update 0.9.0q-DEMO"],
+    "zh_summary": "新增查看牌库未抽牌功能，提高顺子与同花星球牌成长，优化负片视觉效果。",
+    "queries": [
+      "0.9.0q-DEMO 版本更新了什么功能？",
+      "游戏里看牌库未抽取余牌的功能是在哪个测试版加的？",
+      "Update 0.9.0q-DEMO 对 Saturn、Jupiter 和 Negative 做了什么修改？"
+    ]
+  },
+  {
+    "id": "balatro_3388",
+    "title": "Update 0.9.3b-DEMO",
+    "zh_name": "0.9.3b-DEMO 测试版更新",
+    "aliases": ["0.9.3b试玩版", "0.9.3b更新", "Update 0.9.3b-DEMO"],
+    "zh_summary": "暂无文字更新日志记录的Demo测试版本，Wiki仅收录了该版本的实况演示视频。",
+    "queries": [
+      "小丑牌 0.9.3b-DEMO 有官方更新说明吗？",
+      "哪里能看 Balatro 0.9.3b 测试版的实况演示？",
+      "Update 0.9.3b-DEMO 的 Wiki 页面记录了什么信息？"
+    ]
+  },
+  {
+    "id": "balatro_3343",
+    "title": "Update 0.9.3c",
+    "zh_name": "0.9.3c 版本更新",
+    "aliases": ["0.9.3c更新", "0.9.3c补丁", "Update 0.9.3c"],
+    "zh_summary": "提高高底注基础盲注分数，修复交易卡兼容性显示错误及退出弹窗等UI问题。",
+    "queries": [
+      "小丑牌 0.9.3c 补丁更新了什么内容？",
+      "交易卡错误显示兼容蓝图是哪个版本修复的？",
+      "Update 0.9.3c 对高 Ante 的盲注分数做了什么调整？"
+    ]
+  },
+  {
+    "id": "balatro_3342",
+    "title": "Update 0.9.3d",
+    "zh_name": "0.9.3d 版本更新",
+    "aliases": ["0.9.3d更新", "0.9.3d补丁", "Update 0.9.3d"],
+    "zh_summary": "修复读档漏洞与公牛显示负筹码问题，调整健怡可乐为罕见品质并微调最终Boss。",
+    "queries": [
+      "小丑牌 0.9.3d 补丁修复了哪些问题？",
+      "健怡可乐改成罕见品质以及公牛不扣成负筹码是哪个版本？",
+      "Update 0.9.3d 对 Diet Cola 和 Bull 做了什么改动？"
+    ]
+  },
+  {
+    "id": "balatro_3391",
+    "title": "Update 0.9.3e-DEMO",
+    "zh_name": "0.9.3e-DEMO 测试版更新",
+    "aliases": ["0.9.3e试玩版", "0.9.3e更新", "Update 0.9.3e-DEMO"],
+    "zh_summary": "目前Wiki尚未收录任何已知更新内容的早期Demo测试版本。",
+    "queries": [
+      "小丑牌 0.9.3e-DEMO 有没有更新记录？",
+      "Balatro Demo 0.9.3e 版本具体改了什么？",
+      "Update 0.9.3e-DEMO 的已知信息有哪些？"
+    ]
+  },
+  {
+    "id": "balatro_3273",
+    "title": "Update 0.9.3g-DEMO",
+    "zh_name": "0.9.3g-DEMO 测试版更新",
+    "aliases": ["0.9.3g试玩版", "0.9.3g更新", "Update 0.9.3g-DEMO"],
+    "zh_summary": "重做蓝封为回合末留在手中生成星球牌，调整方尖碑为稀有0.2乘倍率等平衡性改动。",
+    "queries": [
+      "0.9.3g-DEMO 测试版对小丑和蜡封做了哪些改动？",
+      "蓝封改成回合结束留在手牌生成星球牌、方尖碑改成稀有是哪个版本？",
+      "Update 0.9.3g-DEMO 中 Blue Seal 和 Obelisk、Gift Card 怎么改的？"
+    ]
+  },
+  {
+    "id": "balatro_3171",
+    "title": "Update 0.9.3i-DEMO",
+    "zh_name": "0.9.3i-DEMO 测试版更新",
+    "aliases": ["0.9.3i试玩版", "0.9.3i更新", "Update 0.9.3i-DEMO"],
+    "zh_summary": "调整A牌基础筹码为11、加强四条基础分，重做公牛计分机制与灵巧/垃圾标签效果。",
+    "queries": [
+      "小丑牌 0.9.3i-DEMO 版本更新了什么？",
+      "A牌变成11筹码以及公牛按当前资金算筹码是哪次Demo更新？",
+      "Update 0.9.3i-DEMO 对 Aces、4oak 和 Bull 有什么调整？"
+    ]
+  },
+  {
+    "id": "balatro_3390",
+    "title": "Update 0.9.3j-DEMO",
+    "zh_name": "0.9.3j-DEMO 实验性测试版更新",
+    "aliases": ["0.9.3j实验版", "0.9.3j更新", "Update 0.9.3j-DEMO"],
+    "zh_summary": "Steam实验性测试版本，修复D6标签多次触发、轨道标签重置及SL版本标签失效等漏洞。",
+    "queries": [
+      "0.9.3j-DEMO 实验版修复了哪些标签漏洞？",
+      "SL大法导致负片或多彩标签不重复触发是在哪个测试版修的？",
+      "Update 0.9.3j-DEMO 怎么修复 D6 和 Orbital 标签的？"
+    ]
+  },
+  {
+    "id": "balatro_3420",
+    "title": "Update 0.9.3k-DEMO",
+    "zh_name": "0.9.3k-DEMO 实验性测试版更新",
+    "aliases": ["0.9.3k实验版", "0.9.3k更新", "Update 0.9.3k-DEMO"],
+    "zh_summary": "Steam实验性测试版本，修复红封与黄金牌联动漏洞，隐形小丑复制时移除负片版本。",
+    "queries": [
+      "0.9.3k-DEMO 实验版更新了哪些内容？",
+      "隐形小丑复制会去掉负片版本、红封不触发黄金牌修复是哪个版本？",
+      "Update 0.9.3k-DEMO 中 Invisible Joker 和 Red Seal 有什么改动？"
+    ]
+  },
+  {
+    "id": "balatro_3165",
+    "title": "Update 0.9.3L-DEMO",
+    "zh_name": "0.9.3L-DEMO 测试版更新",
+    "aliases": ["0.9.3L试玩版", "0.9.3L更新", "Update 0.9.3L-DEMO"],
+    "zh_summary": "调整负片/多彩/镭射/闪箔版本的价格加成为5/5/3/2美元，爆米花改为每回合-4倍率。",
+    "queries": [
+      "0.9.3L-DEMO 版本对卡牌版本价格做了什么调整？",
+      "负片加5块、多彩加5块、镭射加3块、闪箔加2块是哪个版本改的？",
+      "Update 0.9.3L-DEMO 中 Edition 涨价和 Popcorn 改动是什么？"
+    ]
+  },
+  {
+    "id": "balatro_1036",
+    "title": "Update 1.0.0h",
+    "zh_name": "1.0.0h 正式首发版",
+    "aliases": ["1.0.0h版本", "正式版首发", "Update 1.0.0h"],
+    "zh_summary": "2024年2月20日发布的《小丑牌》首个正式公开版本，包含抽象小丑等大量平衡调整。",
+    "queries": [
+      "小丑牌 1.0.0h 是什么时候正式发售的？",
+      "正式版首发相比Demo改了抽象小丑和杂技演员哪些属性？",
+      "Update 1.0.0h 的主要平衡性改动有哪些？"
+    ]
+  },
+  {
+    "id": "balatro_973",
+    "title": "Update 1.0.0j",
+    "zh_name": "1.0.0j 版本更新",
+    "aliases": ["1.0.0j补丁", "1.0.0j更新", "Update 1.0.0j"],
+    "zh_summary": "修复佩尔科复制命运之轮或灵质崩溃、侵蚀无法附加永恒贴纸及云存档失效等问题。",
+    "queries": [
+      "小丑牌 1.0.0j 补丁修复了哪些崩溃bug？",
+      "佩尔科复制命运之轮和灵质闪退是哪个版本修复的？",
+      "Update 1.0.0j 对 Perkeo、Erosion 和 Steam 云存档修了什么？"
+    ]
+  },
+  {
+    "id": "balatro_970",
+    "title": "Update 1.0.0k",
+    "zh_name": "1.0.0k 版本更新",
+    "aliases": ["1.0.0k补丁", "1.0.0k更新", "Update 1.0.0k"],
+    "zh_summary": "削弱Boss盲注手臂使其无法将牌型降级至1级以下，修复种子局标准包与成就崩溃问题。",
+    "queries": [
+      "小丑牌 1.0.0k 更新了什么？",
+      "哪个版本把手臂Boss改成了不能把牌型降到1级以下？",
+      "Update 1.0.0k 对 The Arm 和种子局标准补充包修了什么？"
+    ]
+  },
+  {
+    "id": "balatro_972",
+    "title": "Update 1.0.0L",
+    "zh_name": "1.0.0L 版本更新",
+    "aliases": ["1.0.0L补丁", "1.0.0L更新", "Update 1.0.0L"],
+    "zh_summary": "升级Love2D引擎至11.5并推出Mac版，调整摔跤手不再兼容永恒贴纸，优化CRT滤镜。",
+    "queries": [
+      "小丑牌 1.0.0L 补丁有哪些改动？",
+      "摔跤手小丑取消永恒贴纸以及上线Mac版是在哪个更新？",
+      "Update 1.0.0L 中 Luchador 和 CRT 滤镜改了什么？"
+    ]
+  },
+  {
+    "id": "balatro_968",
+    "title": "Update 1.0.0n",
+    "zh_name": "1.0.0n 版本更新",
+    "aliases": ["1.0.0n补丁", "1.0.0n更新", "Update 1.0.0n"],
+    "zh_summary": "升级Love2D引擎并修复Mac启动问题，修正完成主义者+成就误解锁与挑战模式漏洞。",
+    "queries": [
+      "小丑牌 1.0.0n 补丁修了什么bug？",
+      "完成主义者+成就误解锁以及挑战模式首商店刷出优惠券漏洞是哪版修的？",
+      "Update 1.0.0n 对 Mac 启动和 Completionist+ 做了什么修复？"
+    ]
+  },
+  {
+    "id": "balatro_982",
+    "title": "Update 1.0.1c",
+    "zh_name": "1.0.1c 实验性平衡更新",
+    "aliases": ["1.0.1c实验版", "1.0.1c平衡补丁", "Update 1.0.1c"],
+    "zh_summary": "2024年4月8日发布的Steam实验分支首个大型平衡补丁，大幅调整多张卡牌与机制。",
+    "queries": [
+      "小丑牌 1.0.1c 实验性大更新改了什么？",
+      "发售后第一次大规模平衡性调整是在哪个测试补丁？",
+      "如何参加 Steam 上的 Balatro Update 1.0.1c 实验分支？"
+    ]
+  },
+  {
+    "id": "balatro_1008",
+    "title": "Update 1.0.1e",
+    "zh_name": "1.0.1e 实验性更新",
+    "aliases": ["1.0.1e实验版", "1.0.1e测试版", "Update 1.0.1e"],
+    "zh_summary": "2024年4月27日发布的Steam实验分支测试补丁，需在Steam测试版选项中手动切换体验。",
+    "queries": [
+      "小丑牌 1.0.1e 实验版怎么切换？",
+      "2024年4月底的那个Steam测试分支补丁有哪些信息？",
+      "Balatro Update 1.0.1e 在 Steam 属性里怎么开启 public_experimental？"
+    ]
+  },
+  {
+    "id": "balatro_1010",
+    "title": "Update 1.0.1f",
+    "zh_name": "1.0.1f 正式平衡与优化更新",
+    "aliases": ["1.0.1f更新", "1.0.1f大型补丁", "Update 1.0.1f"],
+    "zh_summary": "升级Love2D修复卡顿，新增减弱动态效果开关，并实装实验分支的贴纸与平衡改动。",
+    "queries": [
+      "小丑牌 1.0.1f 正式大补丁更新了什么？",
+      "减弱动态效果选项以及永恒易腐租用贴纸实装是哪个版本？",
+      "Update 1.0.1f 修复了哪些 Steam Deck 性能问题和界面改进？"
+    ]
+  },
+  {
+    "id": "balatro_1106",
+    "title": "Update 1.0.1g",
+    "zh_name": "1.0.1g（Jimbo的朋友们联动更新）",
+    "aliases": ["Friends of Jimbo", "联动更新1", "1.0.1g"],
+    "zh_summary": "2024年8月27日发布的免费联动更新，可自定义替换人头牌卡面为合作游戏角色。",
+    "queries": [
+      "小丑牌 Friends of Jimbo 第一次联动更新是哪一版？",
+      "可以在设置里把JQK人头牌换成其他游戏角色的免费更新叫什么？",
+      "Update 1.0.1g 联动卡面是什么时候上线的？"
+    ]
+  },
+  {
+    "id": "balatro_1609",
+    "title": "Update 1.0.1j",
+    "zh_name": "1.0.1j 移动端首发版",
+    "aliases": ["手机版更新", "移动端1.0.1j", "Update 1.0.1j"],
+    "zh_summary": "2024年9月26日发布的移动端专属版本，首次登陆iOS、Apple Arcade与安卓并支持触控。",
+    "queries": [
+      "小丑牌手机版 1.0.1j 是什么时候上线的？",
+      "Balatro 安卓版和 iOS 版首发版本号是多少？",
+      "Update 1.0.1j 包含哪些移动端专属适配？"
+    ]
+  },
+  {
+    "id": "balatro_1158",
+    "title": "Update 1.0.1m",
+    "zh_name": "1.0.1m（Jimbo的朋友们2联动更新）",
+    "aliases": ["Friends of Jimbo 2", "联动更新2", "1.0.1m"],
+    "zh_summary": "2024年10月24日全平台免费更新，新增赛博朋克2077、以撒的结合等第二批联动人头牌面。",
+    "queries": [
+      "小丑牌 1.0.1m 更新了哪些联动皮肤？",
+      "赛博朋克2077和以撒的结合联动卡面是哪次更新加的？",
+      "Friends of Jimbo 2（Update 1.0.1m）什么时候发布的？"
+    ]
+  },
+  {
+    "id": "balatro_1222",
+    "title": "Update 1.0.1n",
+    "zh_name": "1.0.1n（Jimbo的朋友们3联动更新）",
+    "aliases": ["Friends of Jimbo 3", "联动更新3", "1.0.1n"],
+    "zh_summary": "2024年12月12日全平台免费更新，新增铲子骑士、饥荒等第三批自定义联动人头牌面。",
+    "queries": [
+      "小丑牌 1.0.1n 联动更新有哪些游戏？",
+      "铲子骑士和饥荒的人头牌替换皮肤在哪个版本？",
+      "Friends of Jimbo 3（Update 1.0.1n）更新内容是什么？"
+    ]
+  },
+  {
+    "id": "balatro_1567",
+    "title": "Update 1.0.1o",
+    "zh_name": "1.0.1o（Jimbo的朋友们4联动更新）",
+    "aliases": ["Friends of Jimbo 4", "联动更新4", "1.0.1o"],
+    "zh_summary": "2025年2月24日全平台免费更新，新增刺客信条、杀戮公主等第四批自定义联动人头牌面。",
+    "queries": [
+      "小丑牌 1.0.1o 更新了什么联动内容？",
+      "刺客信条和杀戮公主皮肤是在第几弹 Jimbo的朋友们 更新的？",
+      "Friends of Jimbo 4（Update 1.0.1o）的发布时间和卡面有哪些？"
+    ]
+  },
+  {
+    "id": "balatro_158",
+    "title": "Updates",
+    "zh_name": "版本更新汇总",
+    "aliases": ["更新日志", "补丁历史", "Updates"],
+    "zh_summary": "汇总《小丑牌》自1.0.0正式版发布以来及测试期间各版本更新历史的索引页面。",
+    "queries": [
+      "小丑牌历代版本更新汇总在哪里看？",
+      "Balatro 从1.0.0发售到现在出过哪些重要补丁？",
+      "Balatro Updates 页面收录了哪些版本记录？"
+    ]
+  },
+  {
+    "id": "balatro_1121",
+    "title": "Uranus",
+    "zh_name": "天王星",
+    "aliases": ["两对星球牌", "Uranus"],
+    "zh_summary": "星球牌，使用后使“两对”牌型升级，每次永久增加+1倍率与+20筹码。",
+    "queries": [
+      "天王星这张星球牌的效果是什么？",
+      "升级两对牌型的星球牌叫什么名字，每级加多少筹码和倍率？",
+      "Uranus 每次使用给 Two Pair 加多少 Chips 和 Mult？"
+    ]
+  },
+  {
+    "id": "balatro_813",
+    "title": "Vagabond",
+    "zh_name": "流浪者",
+    "aliases": ["穷鬼流", "低钱塔罗", "Vagabond"],
+    "zh_summary": "稀有小丑，若出牌时剩余资金不超过$4，则生成1张塔罗牌。",
+    "queries": [
+      "流浪者小丑牌的效果和触发条件是什么？",
+      "钱不超过4块出牌就能刷塔罗牌的小丑叫什么？",
+      "Vagabond 配合信用卡负钱流能无限产 Tarot 吗？"
+    ]
+  },
+  {
+    "id": "balatro_698",
+    "title": "Vampire",
+    "zh_name": "吸血鬼",
+    "aliases": ["吸增强", "点金吸血鬼", "Vampire"],
+    "zh_summary": "罕见小丑，吸收打出的计分增强牌强化效果，每张永久提供X0.1乘倍率。",
+    "queries": [
+      "吸血鬼小丑牌怎么叠乘倍率？",
+      "会把打出去的黄金牌玻璃牌增强吃掉加X倍率的叫什么小丑？",
+      "Vampire 配 Midas Touch（点金术）小丑怎么摆放顺序？"
+    ]
+  },
+  {
+    "id": "balatro_1122",
+    "title": "Venus",
+    "zh_name": "金星",
+    "aliases": ["三条星球牌", "Venus"],
+    "zh_summary": "星球牌，使用后使“三条”牌型升级，每次永久增加+2倍率与+20筹码。",
+    "queries": [
+      "金星星球牌能升级什么牌型？",
+      "每次升级加2倍率和20筹码、对应三条的星球牌是哪颗？",
+      "Venus 对 Three of a Kind 的成长加成是多少？"
+    ]
+  },
+  {
+    "id": "balatro_1768",
+    "title": "Verdant Leaf",
+    "zh_name": "翠绿之叶",
+    "aliases": ["绿叶", "卖小丑Boss", "Verdant Leaf"],
+    "zh_summary": "底注8最终Boss盲注，所有游戏牌被削弱，直到卖掉1张小丑牌才解除。",
+    "queries": [
+      "Boss盲注翠绿之叶怎么打？",
+      "所有手牌都被禁用、必须卖一张小丑才能解封的是哪个Boss？",
+      "遇到 Verdant Leaf 如果全员永恒小丑或者不卖Joker能过吗？"
+    ]
+  },
+  {
+    "id": "balatro_1769",
+    "title": "Violet Vessel",
+    "zh_name": "紫色容器",
+    "aliases": ["紫罗兰容器", "超高分Boss", "三倍分Boss", "Violet Vessel"],
+    "zh_summary": "底注8最终Boss盲注，无特殊限制机制但过关所需分数为常规Boss的3倍。",
+    "queries": [
+      "紫色容器这个Boss盲注有什么效果？",
+      "底注8没有debuff但是分数要求翻三倍、血条巨厚的是哪个Boss？",
+      "Violet Vessel 需要多少倍基础分数，怎么防数值不够翻车？"
+    ]
+  },
+  {
+    "id": "balatro_1710",
+    "title": "Voucher Tag",
+    "zh_name": "优惠券标签",
+    "aliases": ["加券标签", "额外优惠券标签", "Voucher Tag"],
+    "zh_summary": "跳过盲注获得的标签，使下一个商店额外上架1张优惠券。",
+    "queries": [
+      "优惠券标签有什么用？",
+      "跳过小盲注或大盲注能让下个商店多一张优惠券的标签是什么？",
+      "Voucher Tag 是在当前底注马上生效还是下一底注商店生效？"
+    ]
+  },
+  {
+    "id": "balatro_315",
+    "title": "Vouchers",
+    "zh_name": "优惠券",
+    "aliases": ["商店优惠券", "永久增益券", "Vouchers"],
+    "zh_summary": "商店中购买的永久增益道具，共16对32张，击败Boss盲注后刷新。",
+    "queries": [
+      "小丑牌里的优惠券机制是什么，一共有多少张？",
+      "商店左下角卖10块钱、买了整局永久生效的道具叫什么？",
+      "Vouchers 怎么解锁二级升级券，多久刷新一次？"
+    ]
+  },
+  {
+    "id": "balatro_744",
+    "title": "Walkie Talkie",
+    "zh_name": "对讲机",
+    "aliases": ["10-4", "10和4小丑", "Walkie Talkie"],
+    "zh_summary": "普通小丑，打出的每张10或4在计分时提供+10筹码与+4倍率。",
+    "queries": [
+      "对讲机小丑牌是什么效果？",
+      "每张计分的10和4都能加10筹码4倍率的小丑叫什么？",
+      "Walkie Talkie 配合重触发和红封10或4强度怎么样？"
+    ]
+  },
+  {
+    "id": "balatro_1685",
+    "title": "Wasteful",
+    "zh_name": "常弃常新",
+    "aliases": ["浪费", "挥霍", "加弃牌券", "Wasteful"],
+    "zh_summary": "优惠券，购买后每回合永久增加+1弃牌次数（升级版为回收魔法）。",
+    "queries": [
+      "常弃常新优惠券有什么效果？",
+      "花10块钱永久加1次每回合弃牌次数的优惠券叫什么？",
+      "Wasteful 优惠券怎么解锁，它的二级升级券是什么？"
+    ]
+  },
+  {
+    "id": "balatro_734",
+    "title": "Wee Joker",
+    "zh_name": "小小丑",
+    "aliases": ["2小丑", "小不点", "Wee"],
+    "zh_summary": "稀有小丑，每打出一张2并计分时，此小丑永久获得+8筹码。",
+    "queries": [
+      "小小丑（2小丑）的效果和稀有度是什么？",
+      "每次打2计分就永久给自己加8筹码的稀有小丑叫什么？",
+      "Wee Joker 配合 Hack（烂脱口秀演员）和红封2怎么刷筹码？"
+    ]
+  },
+  {
+    "id": "balatro_1643",
+    "title": "White Stake",
+    "zh_name": "白色赌注",
+    "aliases": ["白注", "基础难度", "White Stake"],
+    "zh_summary": "游戏初始的基础赌注难度，没有任何额外负面限制条件。",
+    "queries": [
+      "白色赌注（白注）有什么难度限制吗？",
+      "《小丑牌》最基础、没有debuff的初始难度叫什么注？",
+      "White Stake 通关后能解锁下一级什么赌注？"
+    ]
+  },
+  {
+    "id": "balatro_2561",
+    "title": "Wild cards",
+    "zh_name": "万能牌",
+    "aliases": ["万能增强", "四花色牌", "Wild Card"],
+    "zh_summary": "牌面增强效果，使该游戏牌在判定牌型和花色时可同时视为所有花色。",
+    "queries": [
+      "万能牌（Wild card）有什么作用，用什么塔罗牌贴？",
+      "可以同时当成黑桃红桃梅花方块四种花色来凑同花的增强叫什么？",
+      "Wild cards 遇到禁用特定花色的 Boss 盲注会被全部削弱吗？"
+    ]
+  },
+  {
+    "id": "balatro_699",
+    "title": "Wily Joker",
+    "zh_name": "狡猾小丑",
+    "aliases": ["三条筹码", "三条+100筹码", "Wily"],
+    "zh_summary": "普通小丑，如果打出的牌型包含“三条”，则提供+100筹码。",
+    "queries": [
+      "狡猾小丑的效果是什么，加多少筹码？",
+      "只要出牌里包含三条就加100筹码的白卡小丑叫什么？",
+      "Wily Joker 打葫芦或四条能触发加成吗？"
+    ]
+  },
+  {
+    "id": "balatro_1140",
+    "title": "Wraith",
+    "zh_name": "鬼魂",
+    "aliases": ["怨灵", "清零换稀有", "Wraith"],
+    "zh_summary": "幻灵牌，使用后随机生成1张稀有小丑牌，并将当前资金直接清零。",
+    "queries": [
+      "幻灵牌鬼魂有什么效果和代价？",
+      "把钱全部清零来随机白嫖一张稀有小丑的幻灵牌叫什么？",
+      "负债情况下使用 Wraith 会把负钱也变成 $0 吗？"
+    ]
+  },
+  {
+    "id": "balatro_700",
+    "title": "Wrathful Joker",
+    "zh_name": "暴怒小丑",
+    "aliases": ["黑桃倍率小丑", "黑桃+3倍率", "Wrathful"],
+    "zh_summary": "普通小丑，打出的每张黑桃花色牌在计分时提供+3倍率。",
+    "queries": [
+      "暴怒小丑的效果是什么，对应哪种花色？",
+      "每打出一张黑桃计分就加3倍率的普通小丑叫什么？",
+      "Wrathful Joker 配合蓝图或者箭头在黑桃同花流里怎么用？"
+    ]
+  },
+  {
+    "id": "balatro_1449",
+    "title": "X-ray Vision",
+    "zh_name": "X光视界",
+    "aliases": ["X光眼", "暗牌挑战", "X-ray Vision"],
+    "zh_summary": "挑战模式牌组，抽牌时每张牌有1/4（25%）概率以背面朝上状态抽出。",
+    "queries": [
+      "挑战模式里的 X光视界 规则是什么？",
+      "抽上来的手牌有四分之一概率是背面扣着的是哪个挑战？",
+      "打 X-ray Vision 挑战有什么排序看牌的技巧吗？"
+    ]
+  },
+  {
+    "id": "balatro_564",
+    "title": "Yellow Deck",
+    "zh_name": "黄色牌组",
+    "aliases": ["黄牌组", "开局+10块钱", "Yellow Deck"],
+    "zh_summary": "可解锁牌组，开局额外获得$10（共$14），发现50项收藏即可解锁。",
+    "queries": [
+      "黄色牌组的效果和解锁条件是什么？",
+      "开局直接多10块钱、总共14块起步的是哪个牌组？",
+      "Yellow Deck 适合用来冲击高赌注金注吗？"
+    ]
+  },
+  {
+    "id": "balatro_792",
+    "title": "Yorick",
+    "zh_name": "约里克",
+    "aliases": ["弃牌传奇", "弃23张", "Yorick"],
+    "zh_summary": "传奇小丑，每累计弃掉23张牌便永久获得X1乘倍率（初始为X1）。",
+    "queries": [
+      "传奇小丑约里克怎么叠倍率？",
+      "每弃掉23张牌就加1倍乘算倍率的传奇灵魂小丑叫什么？",
+      "Yorick 配合 Merry Andy 或常弃常新优惠券能叠多高？"
+    ]
+  },
+  {
+    "id": "balatro_2114",
+    "title": "You Get What You Get",
+    "zh_name": "既来之则安之",
+    "aliases": ["不刷新商店成就", "不重骰成就", "You Get What You Get"],
+    "zh_summary": "游戏成就，要求在不重骰（不刷新）商店的情况下赢得一局游戏。",
+    "queries": [
+      "You Get What You Get 成就要怎么解锁？",
+      "全程不刷新商店赢一局给的是什么成就，有什么推荐牌组？",
+      "既来之则安之成就用优惠券降重骰费用或者选白注能做吗？"
+    ]
+  },
+  {
+    "id": "balatro_701",
+    "title": "Zany Joker",
+    "zh_name": "滑稽小丑",
+    "aliases": ["三条+12倍率", "三条倍率", "Zany"],
+    "zh_summary": "普通小丑，如果打出的牌型包含“三条”，则提供+12倍率。",
+    "queries": [
+      "滑稽小丑的效果是什么，加多少倍率？",
+      "打出包含三条的牌型就加12倍率的普通小丑叫什么？",
+      "Zany Joker 和 Mad Joker 的触发牌型有什么区别？"
+    ]
+  },
+  {
+    "id": "balatro_575",
+    "title": "Zodiac Deck",
+    "zh_name": "黄道牌组",
+    "aliases": ["星座牌组", "塔罗星球牌组", "Zodiac Deck"],
+    "zh_summary": "可解锁牌组，开局自带塔罗/星球牌商人与库存过剩优惠券，赢下红注解锁。",
+    "queries": [
+      "黄道牌组的效果和解锁条件是什么？",
+      "开局自带塔罗牌商人、星球牌商人和库存过剩优惠券的是哪个牌组？",
+      "Zodiac Deck 为什么适合玩星座小丑或刷塔罗牌流派？"
+    ]
+  }
+]
